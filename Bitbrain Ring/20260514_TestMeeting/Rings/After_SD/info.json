@@ -1,0 +1,163 @@
+{
+    "events": [
+        {
+            "config": [
+                {
+                    "code": 0,
+                    "key": "Space",
+                    "label": "Sync"
+                }
+            ],
+            "id": "userMarker",
+            "init_values": [
+                -1,
+                -1,
+                -1
+            ],
+            "num_channels": 3,
+            "num_elements": 1
+        },
+        {
+            "device_id": "109",
+            "id": "109_quality",
+            "init_values": [
+                -1,
+                -1,
+                -1
+            ],
+            "num_channels": 3,
+            "num_elements": 1
+        },
+        {
+            "device_id": "108",
+            "id": "108_quality",
+            "init_values": [
+                -1,
+                -1,
+                -1
+            ],
+            "num_channels": 3,
+            "num_elements": 1
+        },
+        {
+            "device_id": "111",
+            "id": "111_quality",
+            "init_values": [
+                -1,
+                -1,
+                -1
+            ],
+            "num_channels": 3,
+            "num_elements": 1
+        }
+    ],
+    "signals": [
+        {
+            "device_id": "109",
+            "device_type": "Ring",
+            "id": "109_signal",
+            "internal": {
+                "pad_end": 0,
+                "pad_ini": 0,
+                "t0": 103229037567.2968,
+                "tn": 104409222121.70438,
+                "utc": {
+                    "enabled": true,
+                    "stable": true,
+                    "t0": 1778755328175918.2,
+                    "tn": 1778756508360472.8
+                }
+            },
+            "num_channels": 5,
+            "num_elements": 2,
+            "sampling_rate": 32,
+            "signal_type": "gsr_bvp_acc",
+            "status": {
+                "enabled": true,
+                "error_flag": 0,
+                "error_message": "",
+                "sd_data_read": true,
+                "sd_sync_read": true
+            },
+            "subject_id": "Y_superv"
+        },
+        {
+            "device_id": "108",
+            "device_type": "Ring",
+            "id": "108_signal",
+            "internal": {
+                "pad_end": 0,
+                "pad_ini": 0,
+                "t0": 103229020128.42583,
+                "tn": 104409258699.98734,
+                "utc": {
+                    "enabled": true,
+                    "stable": true,
+                    "t0": 1778755328158479.5,
+                    "tn": 1778756508397051
+                }
+            },
+            "num_channels": 5,
+            "num_elements": 2,
+            "sampling_rate": 32,
+            "signal_type": "gsr_bvp_acc",
+            "status": {
+                "enabled": true,
+                "error_flag": 0,
+                "error_message": "",
+                "sd_data_read": true,
+                "sd_sync_read": true
+            },
+            "subject_id": "M_post"
+        },
+        {
+            "device_id": "111",
+            "device_type": "Ring",
+            "id": "111_signal",
+            "internal": {
+                "pad_end": 0,
+                "pad_ini": 0,
+                "t0": 103229011960.91998,
+                "tn": 104409258220.10838,
+                "utc": {
+                    "enabled": true,
+                    "stable": true,
+                    "t0": 1778755328150312,
+                    "tn": 1778756508396571
+                }
+            },
+            "num_channels": 5,
+            "num_elements": 2,
+            "sampling_rate": 32,
+            "signal_type": "gsr_bvp_acc",
+            "status": {
+                "enabled": true,
+                "error_flag": 0,
+                "error_message": "",
+                "sd_data_read": true,
+                "sd_sync_read": true
+            },
+            "subject_id": "C_phd"
+        }
+    ],
+    "status": {
+        "ok": true,
+        "t0": null,
+        "timezone": {
+            "id": "Europe/Paris",
+            "offset": "UTC+02:00"
+        },
+        "tn": null,
+        "utc": {
+            "enabled": true,
+            "stable": true,
+            "t0": null,
+            "tn": null
+        }
+    },
+    "system": {
+        "adjust": "lite",
+        "output_format": 1,
+        "version": 2.6
+    }
+}

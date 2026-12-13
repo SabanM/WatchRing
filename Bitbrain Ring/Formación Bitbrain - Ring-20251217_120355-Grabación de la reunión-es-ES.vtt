@@ -1,0 +1,4210 @@
+WEBVTT
+
+f44dd4dd-0c1a-49b8-95df-6b8d47b9f9f2-0
+00:00:02.000 --> 00:00:07.261
+Marta soy formo parte del equipo de
+soporte técnico aquí en Bitrin y mi
+
+f44dd4dd-0c1a-49b8-95df-6b8d47b9f9f2-1
+00:00:07.261 --> 00:00:12.814
+compañera Teresa que también forma parte
+del equipo y vamos a dar hoy la la
+
+f44dd4dd-0c1a-49b8-95df-6b8d47b9f9f2-2
+00:00:12.814 --> 00:00:18.441
+formación del ring antes de empezar.
+Pues nos gustaría saber un poco vuestro
+
+f44dd4dd-0c1a-49b8-95df-6b8d47b9f9f2-3
+00:00:18.441 --> 00:00:22.314
+caso de uso,
+aunque ya nos comentaron un poquito que
+
+f44dd4dd-0c1a-49b8-95df-6b8d47b9f9f2-4
+00:00:22.314 --> 00:00:26.844
+queríais medir ansiedad,
+estrés en doctorandos si nos queréis
+
+f44dd4dd-0c1a-49b8-95df-6b8d47b9f9f2-5
+00:00:26.844 --> 00:00:28.160
+comentar algo más.
+
+cc7cae24-6125-4cdd-b2fa-ae1d507010b4-0
+00:00:30.240 --> 00:00:34.373
+Para la sesión sí,
+a ver un par de Cosillas.
+
+cc7cae24-6125-4cdd-b2fa-ae1d507010b4-1
+00:00:34.373 --> 00:00:42.090
+A lo mejor sí que merece la pena hablar.
+Ahora mismo estamos intentando enfocarnos,
+
+cc7cae24-6125-4cdd-b2fa-ae1d507010b4-2
+00:00:42.090 --> 00:00:47.234
+sobre todo en bueno,
+en situaciones donde no solo es el
+
+cc7cae24-6125-4cdd-b2fa-ae1d507010b4-3
+00:00:47.234 --> 00:00:52.746
+doctorando el que está,
+no que esté yo qué sé sentado en su
+
+cc7cae24-6125-4cdd-b2fa-ae1d507010b4-4
+00:00:52.746 --> 00:00:54.400
+oficina, sino que.
+
+435f2061-4db4-4a36-afcc-0d5fd09db899-0
+00:00:56.640 --> 00:01:00.105
+¿Que es, por ejemplo,
+una reunión de tesis? No,
+
+435f2061-4db4-4a36-afcc-0d5fd09db899-1
+00:01:00.105 --> 00:01:03.426
+que es una un escenario más o menos
+habitual.
+
+435f2061-4db4-4a36-afcc-0d5fd09db899-2
+00:01:03.426 --> 00:01:07.397
+¿Entonces eso hace varias veces no,
+por un lado bueno,
+
+435f2061-4db4-4a36-afcc-0d5fd09db899-3
+00:01:07.397 --> 00:01:12.885
+la gente sí que está más o menos inmóvil,
+no? Entonces, a nivel del sensor,
+
+435f2061-4db4-4a36-afcc-0d5fd09db899-4
+00:01:12.885 --> 00:01:17.939
+esperemos que que eso no sea mucho
+problema. También queremos, claro,
+
+435f2061-4db4-4a36-afcc-0d5fd09db899-5
+00:01:17.939 --> 00:01:23.426
+tomar datos, no solo el doctorando,
+sino a lo mejor si hay el doctorando YY
+
+435f2061-4db4-4a36-afcc-0d5fd09db899-6
+00:01:23.426 --> 00:01:25.520
+un supervisor o supervisores.
+
+43b24235-4e34-4753-8120-0945483df173-0
+00:01:25.880 --> 00:01:32.021
+Hemos habíamos comprado varios sensores
+para poder ponérselo a varias personas a
+
+43b24235-4e34-4753-8120-0945483df173-1
+00:01:32.021 --> 00:01:37.632
+la vez y ver un poco también la bueno
+cosas de o sea sincronía de de esas
+
+43b24235-4e34-4753-8120-0945483df173-2
+00:01:37.632 --> 00:01:41.726
+señales de yo que sé estrés YY derivados
+no muy bien,
+
+43b24235-4e34-4753-8120-0945483df173-3
+00:01:41.726 --> 00:01:47.641
+pues muchas gracias por compartirlo.
+Lo interesante pues así podemos explicar
+
+43b24235-4e34-4753-8120-0945483df173-4
+00:01:47.641 --> 00:01:53.782
+un poco también cómo cómo podéis hacer
+para para conectar varios dispositivos en
+
+43b24235-4e34-4753-8120-0945483df173-5
+00:01:53.782 --> 00:01:54.919
+en el software.
+
+677dac18-decc-4b98-a891-2bc3ea6a9625-0
+00:01:55.480 --> 00:01:59.745
+Vale, vale,
+pues si os parece vamos a comenzar,
+
+677dac18-decc-4b98-a891-2bc3ea6a9625-1
+00:01:59.745 --> 00:02:05.344
+primero vamos a hacer una pequeña
+descripción del dispositivo,
+
+677dac18-decc-4b98-a891-2bc3ea6a9625-2
+00:02:05.344 --> 00:02:10.055
+vamos a conectarlo al al software y luego
+pues nada,
+
+677dac18-decc-4b98-a891-2bc3ea6a9625-3
+00:02:10.055 --> 00:02:17.164
+vamos a grabar una pequeña señal para
+luego poder explicar la estructura de los
+
+677dac18-decc-4b98-a891-2bc3ea6a9625-4
+00:02:17.164 --> 00:02:19.120
+datos que se exportan.
+
+91b027ac-dce6-4e2d-b8da-2e8fb37cbd2c-0
+00:02:19.960 --> 00:02:24.603
+O K, no, no sé si lo habéis.
+Tuvimos un un primer problema con el tema
+
+91b027ac-dce6-4e2d-b8da-2e8fb37cbd2c-1
+00:02:24.603 --> 00:02:28.200
+de que, claro,
+el software es Windows y aquí casi todo
+
+91b027ac-dce6-4e2d-b8da-2e8fb37cbd2c-2
+00:02:28.200 --> 00:02:31.796
+El Mundo usa Mac entonces,
+pero era 1 de lo que tenía.
+
+91b027ac-dce6-4e2d-b8da-2e8fb37cbd2c-3
+00:02:31.796 --> 00:02:37.159
+No sé si sabéis o si entre la gente con
+la que trabajáis o vosotros mismos habéis
+
+91b027ac-dce6-4e2d-b8da-2e8fb37cbd2c-4
+00:02:37.159 --> 00:02:42.521
+conseguido hacerlo funcionar en Mac vía
+sabes con máquinas virtuales o cosas así,
+
+91b027ac-dce6-4e2d-b8da-2e8fb37cbd2c-5
+00:02:42.521 --> 00:02:46.249
+o o no tenéis ni idea de alguien que lo
+haya conseguido.
+
+91b027ac-dce6-4e2d-b8da-2e8fb37cbd2c-6
+00:02:46.249 --> 00:02:48.800
+Nada sería solo para Windows o o Linux.
+
+dedaf70d-a6d2-4d94-89ef-75a3b51acd1f-0
+00:02:49.240 --> 00:02:52.036
+Sí, sí, Ah,
+quiero decir que más o menos hemos
+
+dedaf70d-a6d2-4d94-89ef-75a3b51acd1f-1
+00:02:52.036 --> 00:02:55.189
+conseguido,
+aquí tenemos un ordenador donde lo hemos
+
+dedaf70d-a6d2-4d94-89ef-75a3b51acd1f-2
+00:02:55.189 --> 00:02:59.532
+instalado, que es que es Windows.
+Quiero decir que los t no los tenemos,
+
+dedaf70d-a6d2-4d94-89ef-75a3b51acd1f-3
+00:02:59.532 --> 00:03:02.507
+pero era por saber si teníamos más,
+más opciones,
+
+dedaf70d-a6d2-4d94-89ef-75a3b51acd1f-4
+00:03:02.507 --> 00:03:07.088
+porque esto casi todos los que tenemos ya
+son un poco viejos y no sé qué tal
+
+dedaf70d-a6d2-4d94-89ef-75a3b51acd1f-5
+00:03:07.088 --> 00:03:10.777
+funciona. Vale, vale, bueno, pues sí,
+efectivamente, Windows,
+
+dedaf70d-a6d2-4d94-89ef-75a3b51acd1f-6
+00:03:10.777 --> 00:03:12.800
+Linux es es lo que exportamos o k.
+
+ab6c0e34-15fc-41a0-9532-f06c9bb04862-0
+00:03:13.560 --> 00:03:18.363
+Vale, pues empezamos con el equipo.
+Si os parece bien,
+
+ab6c0e34-15fc-41a0-9532-f06c9bb04862-1
+00:03:18.363 --> 00:03:24.390
+este es el el ring es un dispositivo que
+se usa para medir actividad
+
+ab6c0e34-15fc-41a0-9532-f06c9bb04862-2
+00:03:24.390 --> 00:03:28.844
+cardiovascular y de respuesta orgánica de
+la piel.
+
+ab6c0e34-15fc-41a0-9532-f06c9bb04862-3
+00:03:28.844 --> 00:03:34.434
+Entonces vamos a empezar con los sensores
+que podemos ver aquí.
+
+ab6c0e34-15fc-41a0-9532-f06c9bb04862-4
+00:03:34.434 --> 00:03:40.199
+Esta ventanita transparente,
+por así decirlo que vemos aquí es el
+
+ab6c0e34-15fc-41a0-9532-f06c9bb04862-5
+00:03:40.199 --> 00:03:41.160
+sensor BBP.
+
+e3f33ab3-1033-4e2e-8a03-54d9ea509b93-0
+00:03:41.560 --> 00:03:48.945
+Que significa blood volume pulse entonces
+capta las variaciones de Del volumen de
+
+e3f33ab3-1033-4e2e-8a03-54d9ea509b93-1
+00:03:48.945 --> 00:03:53.629
+la sangre,
+y esto lo que nos permite ver es pues el
+
+e3f33ab3-1033-4e2e-8a03-54d9ea509b93-2
+00:03:53.629 --> 00:03:58.042
+ritmo,
+el pulso y la frecuencia cardíaca del del
+
+e3f33ab3-1033-4e2e-8a03-54d9ea509b93-3
+00:03:58.042 --> 00:04:02.906
+participante.
+Luego aquí tenemos dos sensores que son
+
+e3f33ab3-1033-4e2e-8a03-54d9ea509b93-4
+00:04:02.906 --> 00:04:07.320
+el GSR,
+que que significa galvanik skin respons.
+
+b152815e-33d3-4752-a872-f30000f596a0-0
+00:04:08.840 --> 00:04:13.843
+Y miden, pues,
+la actividad electrodérmica de la piel en
+
+b152815e-33d3-4752-a872-f30000f596a0-1
+00:04:13.843 --> 00:04:19.286
+función a la A la sudoración,
+a la actividad de las glándulas
+
+b152815e-33d3-4752-a872-f30000f596a0-2
+00:04:19.286 --> 00:04:26.748
+sudoríparas de Del participante. ¿Qué más?
+El equipo tiene un acelerómetro de 3 ejes
+
+b152815e-33d3-4752-a872-f30000f596a0-3
+00:04:26.748 --> 00:04:32.717
+interno que esto sirve, pues,
+para identificar y mitigar durante el
+
+b152815e-33d3-4752-a872-f30000f596a0-4
+00:04:32.717 --> 00:04:35.000
+postprocesado de la señal.
+
+a564c984-b018-40e6-a459-f6540aaa7179-0
+00:04:35.360 --> 00:04:39.067
+Pues posibles artefactos por por ruido,
+por movimiento,
+
+a564c984-b018-40e6-a459-f6540aaa7179-1
+00:04:39.067 --> 00:04:43.172
+como estamos trabajando con un equipo que
+usa sensores secos,
+
+a564c984-b018-40e6-a459-f6540aaa7179-2
+00:04:43.172 --> 00:04:46.151
+pues es un poco como como mencionabas
+antes,
+
+a564c984-b018-40e6-a459-f6540aaa7179-3
+00:04:46.151 --> 00:04:48.800
+pues es sensible al movimiento entonces.
+
+f7e98461-faf0-4e60-aae9-d918bf855bd3-0
+00:04:49.000 --> 00:04:53.284
+Pues efectivamente,
+si si lo vais a usar en casos en el que
+
+f7e98461-faf0-4e60-aae9-d918bf855bd3-1
+00:04:53.284 --> 00:04:59.068
+el participante pues va a estar inmóvil,
+pues probablemente obtendréis una señal
+
+f7e98461-faf0-4e60-aae9-d918bf855bd3-2
+00:04:59.068 --> 00:05:02.425
+con una calidad mejor.
+Pero este acelerómetro,
+
+f7e98461-faf0-4e60-aae9-d918bf855bd3-3
+00:05:02.425 --> 00:05:07.781
+pues permite identificar estos posibles
+artefactos YY en el postprocesado,
+
+f7e98461-faf0-4e60-aae9-d918bf855bd3-4
+00:05:07.781 --> 00:05:12.280
+pues eliminarlos o tratarlos como hoy ya
+vosotros consideréis.
+
+b3ec369f-6f95-4a3a-a418-53807d01a316-0
+00:05:13.640 --> 00:05:17.070
+¿Qué más en la parte de atrás del
+dispositivo?
+
+b3ec369f-6f95-4a3a-a418-53807d01a316-1
+00:05:17.070 --> 00:05:22.179
+¿Tenéis una pegatina en dónde viene el
+número de serie de Del equipo?
+
+b3ec369f-6f95-4a3a-a418-53807d01a316-2
+00:05:22.179 --> 00:05:27.727
+Este número de serie es muy importante
+porque nos va a permitir conectar el
+
+b3ec369f-6f95-4a3a-a418-53807d01a316-3
+00:05:27.727 --> 00:05:33.201
+equipo por Bluetooth al ordenador y
+también al software que es sense site.
+
+b3ec369f-6f95-4a3a-a418-53807d01a316-4
+00:05:33.201 --> 00:05:38.018
+Otra cosa importante es que no sé si
+tenéis por ahí el el equipo,
+
+b3ec369f-6f95-4a3a-a418-53807d01a316-5
+00:05:38.018 --> 00:05:41.960
+pero no sé si va a ver si va a ver bien
+en la Cámara.
+
+f3d92265-84ad-499b-9806-efa1e85fc961-0
+00:05:42.440 --> 00:05:48.498
+Genial. Pone que pone input 5 voltios.
+Nosotros recomendamos que el dispositivo
+
+f3d92265-84ad-499b-9806-efa1e85fc961-1
+00:05:48.498 --> 00:05:52.814
+se cargue a través del cablecito micro
+USB al ordenador,
+
+f3d92265-84ad-499b-9806-efa1e85fc961-2
+00:05:52.814 --> 00:05:57.888
+porque si porque si lo conectamos
+directamente a la red eléctrica,
+
+f3d92265-84ad-499b-9806-efa1e85fc961-3
+00:05:57.888 --> 00:06:04.097
+pues corremos el riesgo de que llegue más
+voltaje del que admite y que a lo mejor
+
+f3d92265-84ad-499b-9806-efa1e85fc961-4
+00:06:04.097 --> 00:06:09.398
+la batería se pueda se pueda dañar.
+Entonces así es como recomendamos
+
+f3d92265-84ad-499b-9806-efa1e85fc961-5
+00:06:09.398 --> 00:06:10.079
+cargarlo.
+
+eaf06d4d-63e0-4db7-bfc6-075c76269f29-0
+00:06:11.680 --> 00:06:18.276
+Qué más el dispositivo también como vemos
+aquí tiene una ranurita para para meter
+
+eaf06d4d-63e0-4db7-bfc6-075c76269f29-1
+00:06:18.276 --> 00:06:22.539
+una micro SD de sí habéis levantado la
+mano. Ah, sí,
+
+eaf06d4d-63e0-4db7-bfc6-075c76269f29-2
+00:06:22.539 --> 00:06:29.055
+no era por no cortarte en en el manual
+pone que viene un cablecito con el con el
+
+eaf06d4d-63e0-4db7-bfc6-075c76269f29-3
+00:06:29.055 --> 00:06:32.917
+device.
+Yo no he encontrado ninguno o lo tenéis
+
+eaf06d4d-63e0-4db7-bfc6-075c76269f29-4
+00:06:32.917 --> 00:06:39.191
+escondido en algún sitio que yo no sé o
+ninguno de los 3 que hayamos comprado
+
+eaf06d4d-63e0-4db7-bfc6-075c76269f29-5
+00:06:39.191 --> 00:06:40.720
+tenía un cablecito.
+
+f736c9d2-ddec-4160-b395-35fb63b3efd4-0
+00:06:41.760 --> 00:06:47.424
+¿Por por suerte tenía yo 1 por aquí,
+pero vamos, que fue milagro, vale?
+
+f736c9d2-ddec-4160-b395-35fb63b3efd4-1
+00:06:47.424 --> 00:06:52.773
+Pues bien, 3 de acorrigerme,
+pero no sé si si que va incluido en en
+
+f736c9d2-ddec-4160-b395-35fb63b3efd4-2
+00:06:52.773 --> 00:06:57.808
+los equipos el cable.
+¿Si lo pone en la guía de usuario debería
+
+f736c9d2-ddec-4160-b395-35fb63b3efd4-3
+00:06:57.808 --> 00:07:01.506
+de ir, sí,
+si lo pone en la guía una pregunta,
+
+f736c9d2-ddec-4160-b395-35fb63b3efd4-4
+00:07:01.506 --> 00:07:06.934
+no tendréis alguna cajita adicional
+blanca que haya ido por ahí? Ah,
+
+f736c9d2-ddec-4160-b395-35fb63b3efd4-5
+00:07:06.934 --> 00:07:07.800
+pues a ver.
+
+b68e7b7b-5ed5-456c-9571-f31e9ccbc607-0
+00:07:11.160 --> 00:07:18.156
+Es que hay veces que los cargadores se
+adjuntan en otra cajita diferente por si
+
+b68e7b7b-5ed5-456c-9571-f31e9ccbc607-1
+00:07:18.156 --> 00:07:23.403
+podéis echar un vistazo si tenéis ahí no
+aquí en o sea hay,
+
+b68e7b7b-5ed5-456c-9571-f31e9ccbc607-2
+00:07:23.403 --> 00:07:29.700
+hay hay mucho plástico de este de
+burbujas, pero no, no hay vale, vale,
+
+b68e7b7b-5ed5-456c-9571-f31e9ccbc607-3
+00:07:29.700 --> 00:07:35.735
+o sea, tenéis una caja de cartón,
+entiendo y os han venido 3 cajitas
+
+b68e7b7b-5ed5-456c-9571-f31e9ccbc607-4
+00:07:35.735 --> 00:07:40.720
+separadas. ¿La caja es esta, vale?
+Y vamos, si lo miras.
+
+1c14a014-317b-4525-b816-2cdd0bf1dbf6-0
+00:07:41.160 --> 00:07:47.873
+No sé está si quita la tarjeta micro SDY
+demás, pero no hay nada de de cables,
+
+1c14a014-317b-4525-b816-2cdd0bf1dbf6-1
+00:07:47.873 --> 00:07:51.867
+vale,
+es posible que se pueda levantar como en
+
+1c14a014-317b-4525-b816-2cdd0bf1dbf6-2
+00:07:51.867 --> 00:07:55.947
+los teléfonos,
+eso que hay ahí y debajo está el
+
+1c14a014-317b-4525-b816-2cdd0bf1dbf6-3
+00:07:55.947 --> 00:08:01.131
+cablecito. No sé si lo habéis levantado,
+lo lo he intentado,
+
+1c14a014-317b-4525-b816-2cdd0bf1dbf6-4
+00:08:01.131 --> 00:08:04.870
+pero no veo una manera fácil de
+levantarlo.
+
+1c14a014-317b-4525-b816-2cdd0bf1dbf6-5
+00:08:04.870 --> 00:08:07.760
+Salgo rompiendo la caja con una y.
+
+e7776ff9-fb47-4e70-9d69-3fcc92b825fa-0
+00:08:12.760 --> 00:08:17.961
+O sea, no, no está, no parece,
+está diseñado para que se Levante, vale,
+
+e7776ff9-fb47-4e70-9d69-3fcc92b825fa-1
+00:08:17.961 --> 00:08:22.513
+es que ahora mismo no,
+no tengo en mente cómo es el packaging,
+
+e7776ff9-fb47-4e70-9d69-3fcc92b825fa-2
+00:08:22.513 --> 00:08:26.992
+por eso lo lo preguntaba por si estuviese
+como los teléfonos,
+
+e7776ff9-fb47-4e70-9d69-3fcc92b825fa-3
+00:08:26.992 --> 00:08:31.471
+sabes que no lo tengo claro. Eso lo sí,
+sí que esta vale, no,
+
+e7776ff9-fb47-4e70-9d69-3fcc92b825fa-4
+00:08:31.471 --> 00:08:34.000
+no estaba muy usable, pero como la.
+
+9c403573-9c68-4123-b24e-31b55d7c7acd-0
+00:08:34.640 --> 00:08:39.617
+Vale, vale, sí que tiene el agujerito,
+pero como encima iba esto,
+
+9c403573-9c68-4123-b24e-31b55d7c7acd-1
+00:08:39.617 --> 00:08:45.800
+pero si no se ve la manera de quitar el
+vale genial, pues nada, eso eso resuelto.
+
+9c403573-9c68-4123-b24e-31b55d7c7acd-2
+00:08:45.800 --> 00:08:50.476
+Vale, pues muchas gracias.
+Qué bien este no es muy intuitivo,
+
+9c403573-9c68-4123-b24e-31b55d7c7acd-3
+00:08:50.476 --> 00:08:56.810
+sí vale por si a otro por si es referente,
+le pasa que sepáis que esto viene el ahí
+
+9c403573-9c68-4123-b24e-31b55d7c7acd-4
+00:08:56.810 --> 00:09:02.240
+debajo, pero no es fácil verlo,
+pues muchas gracias, sí, vale, iba por.
+
+24b5a103-2579-4dc5-b95c-9e2052bf0074-0
+00:09:02.680 --> 00:09:09.534
+¿Por la Micro SD? Sí, pues efectivamente,
+como como podéis ver ahí también en
+
+24b5a103-2579-4dc5-b95c-9e2052bf0074-1
+00:09:09.534 --> 00:09:14.983
+vuestros dispositivos,
+pues hay una ranurita para una tarjeta
+
+24b5a103-2579-4dc5-b95c-9e2052bf0074-2
+00:09:14.983 --> 00:09:20.256
+micro SD de 8 gigas.
+Y esto pues podéis elegir si hacer las
+
+24b5a103-2579-4dc5-b95c-9e2052bf0074-3
+00:09:20.256 --> 00:09:27.022
+grabaciones simplemente de desde el
+software o si queréis tener un backup de
+
+24b5a103-2579-4dc5-b95c-9e2052bf0074-4
+00:09:27.022 --> 00:09:32.120
+esas grabaciones en en la micro SD,
+pues lo podéis hacer.
+
+f6ca0493-49d9-471f-acdb-bd4f79c24035-0
+00:09:32.200 --> 00:09:38.906
+¿Esto el el objetivo es que pues por la
+naturaleza inalámbrica del Bluetooth hay
+
+f6ca0493-49d9-471f-acdb-bd4f79c24035-1
+00:09:38.906 --> 00:09:42.632
+veces,
+aunque no es lo habitual que se pueda
+
+f6ca0493-49d9-471f-acdb-bd4f79c24035-2
+00:09:42.632 --> 00:09:48.427
+perder alguna muestra entonces?
+¿Pues a posteriori de la grabación se
+
+f6ca0493-49d9-471f-acdb-bd4f79c24035-3
+00:09:48.427 --> 00:09:53.146
+pueden importar,
+pues las pequeñas muestras que se hayan
+
+f6ca0493-49d9-471f-acdb-bd4f79c24035-4
+00:09:53.146 --> 00:09:57.866
+podido perder,
+pues con lo que se haya grabado en la SD,
+
+f6ca0493-49d9-471f-acdb-bd4f79c24035-5
+00:09:57.866 --> 00:09:58.280
+vale?
+
+59e6f519-4974-478d-b066-94ab5b620ed4-0
+00:09:58.520 --> 00:10:03.244
+Pues dicho esto,
+vamos a vamos a pasar a a ver cómo se
+
+59e6f519-4974-478d-b066-94ab5b620ed4-1
+00:10:03.244 --> 00:10:08.484
+conecta el equipo por por Bluetooth al
+ordenador. Para ello,
+
+59e6f519-4974-478d-b066-94ab5b620ed4-2
+00:10:08.484 --> 00:10:15.356
+pues tenemos un botón aquí de encendido,
+que si mantenemos pulsado vemos que se
+
+59e6f519-4974-478d-b066-94ab5b620ed4-3
+00:10:15.356 --> 00:10:19.480
+van a encender unas leds blancas que
+parpadean.
+
+1b04d3a0-10a5-4717-9755-d1cda397b269-0
+00:10:21.720 --> 00:10:27.691
+Y esto significa que el dispositivo está
+encendido y preparado para para conectar
+
+1b04d3a0-10a5-4717-9755-d1cda397b269-1
+00:10:27.691 --> 00:10:31.113
+por Bluetooth justo debajo de esta luz
+blanca.
+
+1b04d3a0-10a5-4717-9755-d1cda397b269-2
+00:10:31.113 --> 00:10:34.390
+Aunque ahora vemos que se encienden las
+dos,
+
+1b04d3a0-10a5-4717-9755-d1cda397b269-3
+00:10:34.390 --> 00:10:40.289
+hay otra LED que se encenderá de color
+rojo cuando el equipo tenga batería baja.
+
+1b04d3a0-10a5-4717-9755-d1cda397b269-4
+00:10:40.289 --> 00:10:44.367
+Cuando esto ocurre,
+pues nosotros recomendamos parar de
+
+1b04d3a0-10a5-4717-9755-d1cda397b269-5
+00:10:44.367 --> 00:10:50.120
+grabar porque el nivel de batería bajo
+puede afectar a la calidad de la señal.
+
+7b388d55-3d15-45f6-a611-a1b92839ef72-0
+00:10:50.560 --> 00:10:53.670
+Y poner a cargar el equipo como acabamos
+de explicar.
+
+7b388d55-3d15-45f6-a611-a1b92839ef72-1
+00:10:53.670 --> 00:10:58.336
+Y también recomendamos que no se use el
+equipo mientras se está cargando. ¿Vale,
+
+7b388d55-3d15-45f6-a611-a1b92839ef72-2
+00:10:58.336 --> 00:11:02.080
+una vez tenemos al encenderlo,
+perdona que te corte, encenderlo,
+
+7b388d55-3d15-45f6-a611-a1b92839ef72-3
+00:11:02.080 --> 00:11:05.249
+parpadea, no?
+Efectivamente que parpadee la luz blanca
+
+7b388d55-3d15-45f6-a611-a1b92839ef72-4
+00:11:05.249 --> 00:11:09.800
+significa que está encendido YY que se va
+a y que está listo para emparejarse.
+
+6a40a653-4bc1-4632-b606-86e891aa31d9-0
+00:11:10.800 --> 00:11:17.401
+Entonces voy a compartir mi pantalla para
+explicaros cómo se conecta.
+
+6a40a653-4bc1-4632-b606-86e891aa31d9-1
+00:11:17.401 --> 00:11:23.531
+¿Cómo se hace la conexión por Bluetooth
+al ordenador? ¿Entonces?
+
+6a40a653-4bc1-4632-b606-86e891aa31d9-2
+00:11:23.531 --> 00:11:30.321
+Pues vendríamos aquí y vamos a la
+configuración de de Bluetooth del del
+
+6a40a653-4bc1-4632-b606-86e891aa31d9-3
+00:11:30.321 --> 00:11:37.394
+ordenador y vamos a añadir el nuevo
+dispositivo fijándonos en el número de
+
+6a40a653-4bc1-4632-b606-86e891aa31d9-4
+00:11:37.394 --> 00:11:37.960
+serie.
+
+5cedd0c6-0e7b-4522-be84-e18d25fd154a-0
+00:11:38.440 --> 00:11:44.743
+Le damos a agregar un dispositivo nuevo y
+aquí nos deberá aparecer nuestro nuestro
+
+5cedd0c6-0e7b-4522-be84-e18d25fd154a-1
+00:11:44.743 --> 00:11:48.692
+número de serie,
+que en mi caso es este el acabado.
+
+5cedd0c6-0e7b-4522-be84-e18d25fd154a-2
+00:11:48.692 --> 00:11:53.933
+En 009 pulsamos y nos aparecerá un
+mensajito de conectar por un PIN.
+
+5cedd0c6-0e7b-4522-be84-e18d25fd154a-3
+00:11:53.933 --> 00:11:59.857
+Le damos a conectar directamente porque
+realmente en este en este dispositivo
+
+5cedd0c6-0e7b-4522-be84-e18d25fd154a-4
+00:11:59.857 --> 00:12:04.945
+pues no tenemos ninguna pantalla donde
+podamos comprobar este PIN,
+
+5cedd0c6-0e7b-4522-be84-e18d25fd154a-5
+00:12:04.945 --> 00:12:07.680
+pero simplemente es es el protocolo.
+
+1a68ebee-b163-4fab-90d9-b5a7fad331d5-0
+00:12:09.280 --> 00:12:12.776
+Vale,
+pues una vez ya lo tenemos conectado,
+
+1a68ebee-b163-4fab-90d9-b5a7fad331d5-1
+00:12:12.776 --> 00:12:19.212
+aquí lo vemos que que está emparejado.
+Podemos abrir el software de grabación de
+
+1a68ebee-b163-4fab-90d9-b5a7fad331d5-2
+00:12:19.212 --> 00:12:25.569
+datos en crudo que se llama senslight,
+que yo lo tengo por aquí abierto y vamos
+
+1a68ebee-b163-4fab-90d9-b5a7fad331d5-3
+00:12:25.569 --> 00:12:29.224
+a poder hacer las configuraciones
+necesarias,
+
+1a68ebee-b163-4fab-90d9-b5a7fad331d5-4
+00:12:29.224 --> 00:12:32.800
+pues para conectar el dispositivo y
+iniciar.
+
+48501720-7349-43f1-91f5-6748c0bbcbd1-0
+00:12:34.040 --> 00:12:39.022
+Configurar un estudio entonces vamos a
+empezar por esta primera pantalla que se
+
+48501720-7349-43f1-91f5-6748c0bbcbd1-1
+00:12:39.022 --> 00:12:44.005
+llama Recording y aquí vamos a tener que
+introducir los parámetros del estudio,
+
+48501720-7349-43f1-91f5-6748c0bbcbd1-2
+00:12:44.005 --> 00:12:48.053
+el ID del participante,
+pues puede tomar valores alfanuméricos y
+
+48501720-7349-43f1-91f5-6748c0bbcbd1-3
+00:12:48.053 --> 00:12:52.787
+esto sirve pues para identificar los
+distintos participantes aquí tendremos
+
+48501720-7349-43f1-91f5-6748c0bbcbd1-4
+00:12:52.787 --> 00:12:56.648
+que introducir un nombre para la carpeta
+de la base de datos.
+
+48501720-7349-43f1-91f5-6748c0bbcbd1-5
+00:12:56.648 --> 00:13:01.320
+¿Dónde se van a guardar todas las
+grabaciones? Y en mi caso, por supuesto.
+
+22be6642-e006-4f95-bfbc-e6bc026db94a-0
+00:13:01.880 --> 00:13:09.422
+Demo de de la Universidad de Valladolid.
+Y luego aquí en el output folder es la
+
+22be6642-e006-4f95-bfbc-e6bc026db94a-1
+00:13:09.422 --> 00:13:16.965
+ruta de vuestro ordenador donde queráis
+guardar este esta base de datos también
+
+22be6642-e006-4f95-bfbc-e6bc026db94a-2
+00:13:16.965 --> 00:13:21.962
+esto lo podéis configurar a vuestra a
+vuestro gusto.
+
+22be6642-e006-4f95-bfbc-e6bc026db94a-3
+00:13:21.962 --> 00:13:28.280
+Hacemos clic en SAVE y la configuración
+se ha para guardado ahora.
+
+36906158-997c-48d9-839e-22b9d5446285-0
+00:13:29.360 --> 00:13:33.235
+Para añadir un nuevo dispositivo para
+poder grabar,
+
+36906158-997c-48d9-839e-22b9d5446285-1
+00:13:33.235 --> 00:13:37.931
+hacemos clic en este botón azul este más
+y añadimos un sensor.
+
+36906158-997c-48d9-839e-22b9d5446285-2
+00:13:37.931 --> 00:13:42.850
+Se nos abre esta este esta ventanita
+donde vamos a configurar las
+
+36906158-997c-48d9-839e-22b9d5446285-3
+00:13:42.850 --> 00:13:48.440
+características del dispositivo.
+El tipo de dispositivo en este caso es un
+
+36906158-997c-48d9-839e-22b9d5446285-4
+00:13:48.440 --> 00:13:52.913
+ring y le vamos a dar un nombre.
+Pues porque efectivamente,
+
+36906158-997c-48d9-839e-22b9d5446285-5
+00:13:52.913 --> 00:13:55.000
+como como nos has comentado.
+
+c78c4c42-0c87-4e15-87f2-593df724af86-0
+00:13:57.080 --> 00:14:01.888
+Si vais a usar varios a la vez en
+distintos participantes,
+
+c78c4c42-0c87-4e15-87f2-593df724af86-1
+00:14:01.888 --> 00:14:05.962
+pues necesitaréis identificarlos de
+cierta forma,
+
+c78c4c42-0c87-4e15-87f2-593df724af86-2
+00:14:05.962 --> 00:14:11.911
+pues está nombrándolos de forma distinta.
+Los podréis identificar. Vale,
+
+c78c4c42-0c87-4e15-87f2-593df724af86-3
+00:14:11.911 --> 00:14:16.149
+este paso es importante y es el ID del
+dispositivo.
+
+c78c4c42-0c87-4e15-87f2-593df724af86-4
+00:14:16.149 --> 00:14:21.120
+Aquí lo que tenéis que hacer es sustituir
+estas 3 últimas x.
+
+ef69248a-37cd-4af2-a8a3-840b429c580d-0
+00:14:21.480 --> 00:14:27.402
+Por los 3 últimos dígitos que aparezcan
+en el número de serie de vuestro equipo.
+
+ef69248a-37cd-4af2-a8a3-840b429c580d-1
+00:14:27.402 --> 00:14:32.740
+En mi caso pues es el 009. ¿Vale?
+Aquí tenemos las señales que que puede
+
+ef69248a-37cd-4af2-a8a3-840b429c580d-2
+00:14:32.740 --> 00:14:36.762
+grabar el dispositivo,
+como hemos explicado la de GSR,
+
+ef69248a-37cd-4af2-a8a3-840b429c580d-3
+00:14:36.762 --> 00:14:40.199
+que es la de la actividad arbánica de la
+piel,
+
+ef69248a-37cd-4af2-a8a3-840b429c580d-4
+00:14:40.199 --> 00:14:43.782
+el BBP para el ritmo cardíaco y el
+acelerómetro.
+
+ef69248a-37cd-4af2-a8a3-840b429c580d-5
+00:14:43.782 --> 00:14:49.120
+En nuestro caso las vamos a mantener las
+3 seleccionadas para grabarlas.
+
+588705c1-4105-4304-99d0-3c09e783d711-0
+00:14:50.760 --> 00:14:56.641
+Estos selectores son lo que va a
+dictaminar lo que vais a grabar. Entonces,
+
+588705c1-4105-4304-99d0-3c09e783d711-1
+00:14:56.641 --> 00:15:00.819
+si no queréis grabar alguna de las 3,
+por lo que sea,
+
+588705c1-4105-4304-99d0-3c09e783d711-2
+00:15:00.819 --> 00:15:05.308
+es aquí el momento donde tenéis que que
+decidirlo. Luego,
+
+588705c1-4105-4304-99d0-3c09e783d711-3
+00:15:05.308 --> 00:15:10.647
+si queréis grabar con la SD,
+también lo tenéis que seleccionar aquí.
+
+588705c1-4105-4304-99d0-3c09e783d711-4
+00:15:10.647 --> 00:15:15.600
+Y el es el streaming es pues,
+un sistema que permite dos cosas.
+
+ae3d7f76-a893-4b17-a27c-54febf0ad68a-0
+00:15:17.960 --> 00:15:22.416
+¿Trabajar con los con los datos en tiempo
+real?
+
+ae3d7f76-a893-4b17-a27c-54febf0ad68a-1
+00:15:22.416 --> 00:15:29.565
+Pues por ejemplo para trabajar con
+aplicaciones de terceros que también sean
+
+ae3d7f76-a893-4b17-a27c-54febf0ad68a-2
+00:15:29.565 --> 00:15:35.508
+compatibles por con el SLY para hacer
+para sincronizar equipos,
+
+ae3d7f76-a893-4b17-a27c-54febf0ad68a-3
+00:15:35.508 --> 00:15:42.657
+que en este caso pues si no son de
+bitbrain que que también sean compatibles
+
+ae3d7f76-a893-4b17-a27c-54febf0ad68a-4
+00:15:42.657 --> 00:15:46.000
+con con el SL en nuestro caso, pues.
+
+10c98a28-6cd9-4eb0-9fb0-fbd994a8b653-0
+00:15:46.720 --> 00:15:52.024
+Vamos a a dejarlo así y bueno,
+esta veletita sirve para poder chequear
+
+10c98a28-6cd9-4eb0-9fb0-fbd994a8b653-1
+00:15:52.024 --> 00:15:57.702
+para poder confirmar la versión del
+firmware en caso de que a lo mejor pues
+
+10c98a28-6cd9-4eb0-9fb0-fbd994a8b653-2
+00:15:57.702 --> 00:16:01.138
+tengáis algún problema y pues nosotros
+Jesús,
+
+10c98a28-6cd9-4eb0-9fb0-fbd994a8b653-3
+00:16:01.138 --> 00:16:06.816
+para nosotros pues a lo mejor pueda ser
+valioso saber la versión con la que
+
+10c98a28-6cd9-4eb0-9fb0-fbd994a8b653-4
+00:16:06.816 --> 00:16:11.000
+estáis usando,
+pues será aquí donde podéis encontrarla.
+
+7febd30b-9e29-4ec1-b142-4b2def9b5361-0
+00:16:11.880 --> 00:16:15.195
+Vale,
+pues una vez tenemos ya todos estos
+
+7febd30b-9e29-4ec1-b142-4b2def9b5361-1
+00:16:15.195 --> 00:16:20.958
+parámetros, podemos guardarlos.
+Damos click asset y ya tendremos aquí en
+
+7febd30b-9e29-4ec1-b142-4b2def9b5361-2
+00:16:20.958 --> 00:16:24.827
+la lista de sensores disponibles nuestro
+sensor.
+
+7febd30b-9e29-4ec1-b142-4b2def9b5361-3
+00:16:24.827 --> 00:16:31.222
+¿Estos 3 botones nos sirven el primero?
+Pues para comprobar si si el dispositivo
+
+7febd30b-9e29-4ec1-b142-4b2def9b5361-4
+00:16:31.222 --> 00:16:32.880
+está bien emparejado.
+
+0c67c7a1-fed8-48a9-a51e-26358ee74752-0
+00:16:34.160 --> 00:16:38.827
+Vamos a ver muy bien el siguiente botón
+que es un lápiz,
+
+0c67c7a1-fed8-48a9-a51e-26358ee74752-1
+00:16:38.827 --> 00:16:45.051
+pues nos sirve para editar los los
+parámetros que acabamos de de configurar
+
+0c67c7a1-fed8-48a9-a51e-26358ee74752-2
+00:16:45.051 --> 00:16:49.310
+y el botón de la papelera,
+pues para eliminar vale,
+
+0c67c7a1-fed8-48a9-a51e-26358ee74752-3
+00:16:49.310 --> 00:16:55.615
+ahora seleccionamos este dispositivo y
+con estas flechitas lo pasamos a esta
+
+0c67c7a1-fed8-48a9-a51e-26358ee74752-4
+00:16:55.615 --> 00:16:58.400
+lista de participantes y sensores.
+
+64fdc5a3-d073-49c4-8c7f-c5148f498d91-0
+00:16:59.080 --> 00:17:05.433
+Donde tenemos el número de serie del
+sensor y el participante que que vamos a
+
+64fdc5a3-d073-49c4-8c7f-c5148f498d91-1
+00:17:05.433 --> 00:17:08.936
+usar.
+Si si como habéis comentado que a lo
+
+64fdc5a3-d073-49c4-8c7f-c5148f498d91-2
+00:17:08.936 --> 00:17:14.638
+mejor usáis varios dispositivos a la vez
+con participantes distintos,
+
+64fdc5a3-d073-49c4-8c7f-c5148f498d91-3
+00:17:14.638 --> 00:17:20.340
+pues tendréis que cambiar estos
+parámetros de Del participante cuando
+
+64fdc5a3-d073-49c4-8c7f-c5148f498d91-4
+00:17:20.340 --> 00:17:25.880
+añadáis el nuevo el nuevo dispositivo con
+el nuevo número de serie.
+
+01ef68f6-a1eb-49fc-95a4-380bc670dc31-0
+00:17:26.880 --> 00:17:32.802
+Entonces aquí pues podréis tener
+distintos dispositivos con distintos
+
+01ef68f6-a1eb-49fc-95a4-380bc670dc31-1
+00:17:32.802 --> 00:17:39.485
+participantes y lanzarlos a la vez a
+través de este botón que es START y es lo
+
+01ef68f6-a1eb-49fc-95a4-380bc670dc31-2
+00:17:39.485 --> 00:17:46.084
+que yo voy a hacer ahora mismo muy bien.
+¿Esta es la la ventana principal del
+
+01ef68f6-a1eb-49fc-95a4-380bc670dc31-3
+00:17:46.084 --> 00:17:50.145
+perdona?
+Sí dime es que ya que tenemos varios y
+
+01ef68f6-a1eb-49fc-95a4-380bc670dc31-4
+00:17:50.145 --> 00:17:55.560
+vamos a hacer la prueba,
+tengo ya 1 metido en nuestro Senslite.
+
+a1fa4c12-d2c2-40b6-9734-5e50818f16c5-0
+00:17:57.360 --> 00:18:02.270
+Pero creo que voy a conectar el otro.
+¿Se pueden conectar varios al mismo
+
+a1fa4c12-d2c2-40b6-9734-5e50818f16c5-1
+00:18:02.270 --> 00:18:07.446
+ordenador a la vez? Entiendo, sí, vale,
+voy a voy a conectar por Bluetooth el
+
+a1fa4c12-d2c2-40b6-9734-5e50818f16c5-2
+00:18:07.446 --> 00:18:08.840
+segundo para por eso.
+
+77c471ac-2185-4bc5-a645-03eed10888d2-0
+00:18:26.680 --> 00:18:30.249
+¿Estáis teniendo problemas para
+conectarlo o no?
+
+77c471ac-2185-4bc5-a645-03eed10888d2-1
+00:18:30.249 --> 00:18:35.786
+¿Simplemente es que como lo estaba
+haciendo mientras hablabas, digo, bueno,
+
+77c471ac-2185-4bc5-a645-03eed10888d2-2
+00:18:35.786 --> 00:18:41.104
+para no perderme lo que dices,
+vamos a conectar el segundo, vale? Bueno,
+
+77c471ac-2185-4bc5-a645-03eed10888d2-3
+00:18:41.104 --> 00:18:44.674
+si no, si,
+si si lo preferís como la sesión va a
+
+77c471ac-2185-4bc5-a645-03eed10888d2-4
+00:18:44.674 --> 00:18:45.839
+estar grabada o.
+
+407b073a-aebd-4469-8c81-c28b60340111-0
+00:18:46.400 --> 00:18:51.596
+La la podéis,
+vais a poder revisarla cuando queráis,
+
+407b073a-aebd-4469-8c81-c28b60340111-1
+00:18:51.596 --> 00:18:56.106
+pero sí, sí, no,
+pero bueno es es porque así,
+
+407b073a-aebd-4469-8c81-c28b60340111-2
+00:18:56.106 --> 00:19:02.480
+si hay algún problema,
+lo podemos ver directamente. Guardo esta.
+
+d98ee50a-439f-462a-be0b-564264380270-0
+00:19:17.880 --> 00:19:23.779
+Y lo pasamos aquí. Vale, genial,
+ya tenemos dos, dos. Si le doy a START no,
+
+d98ee50a-439f-462a-be0b-564264380270-1
+00:19:23.779 --> 00:19:29.679
+no hay que seleccionarlos no. O sea,
+si le das a START todos los que hay en
+
+d98ee50a-439f-462a-be0b-564264380270-2
+00:19:29.679 --> 00:19:33.948
+esa caja van,
+sino quizás compartirnos tú la pantalla,
+
+d98ee50a-439f-462a-be0b-564264380270-3
+00:19:33.948 --> 00:19:40.158
+porque como no lo vemos es un poquito.
+Estoy compartir esa pantalla por la cosa
+
+d98ee50a-439f-462a-be0b-564264380270-4
+00:19:40.158 --> 00:19:45.359
+de Windows, pero vamos,
+que es simplemente cuando estáis vosotros.
+
+a0ebc7e0-e2d6-40fb-af5d-4e17dd5d00f6-0
+00:19:46.160 --> 00:19:52.581
+Donde pone participan San Censors.
+Ahí hay. Tengo ahora dos filas. Sí,
+
+a0ebc7e0-e2d6-40fb-af5d-4e17dd5d00f6-1
+00:19:52.581 --> 00:19:57.194
+entiendo que no hay ninguna manera de
+seleccionar,
+
+a0ebc7e0-e2d6-40fb-af5d-4e17dd5d00f6-2
+00:19:57.194 --> 00:20:04.611
+con lo cual si le doy a START va a estar.
+¿Si están los dos sensores aquí en esta
+
+a0ebc7e0-e2d6-40fb-af5d-4e17dd5d00f6-3
+00:20:04.611 --> 00:20:11.213
+lista de Participans San Censors,
+cuando le deis a START se van a lanzar
+
+a0ebc7e0-e2d6-40fb-af5d-4e17dd5d00f6-4
+00:20:11.213 --> 00:20:12.480
+los dos, vale?
+
+ba38a626-2e6e-48b6-8224-1970412b295a-0
+00:20:16.000 --> 00:20:21.591
+Vale, pues estamos, parece, sí,
+y puedo cambiar de una señora a otra,
+
+ba38a626-2e6e-48b6-8224-1970412b295a-1
+00:20:21.591 --> 00:20:26.223
+vale, efectivamente,
+voy a explicar esa parte así también
+
+ba38a626-2e6e-48b6-8224-1970412b295a-2
+00:20:26.223 --> 00:20:32.533
+vosotros lo podéis ir viendo a medida que
+avanzamos. Pues efectivamente, aquí,
+
+ba38a626-2e6e-48b6-8224-1970412b295a-3
+00:20:32.533 --> 00:20:37.485
+en este listado de de equipos
+seleccionados para esta sesión,
+
+ba38a626-2e6e-48b6-8224-1970412b295a-4
+00:20:37.485 --> 00:20:41.239
+pues tendréis vuestros distintos
+dispositivos.
+
+8bcf80b4-013f-4ae3-aaff-6b53438e8976-0
+00:20:41.680 --> 00:20:47.838
+Con los distintos participantes y aquí
+pues tendréis información del
+
+8bcf80b4-013f-4ae3-aaff-6b53438e8976-1
+00:20:47.838 --> 00:20:54.532
+participante, el nombre del equipo,
+el nombre que le le habéis dado a cada
+
+8bcf80b4-013f-4ae3-aaff-6b53438e8976-2
+00:20:54.532 --> 00:21:01.851
+equipo y unos iconos de donde podéis ver,
+pues la conectividad del equipo si está
+
+8bcf80b4-013f-4ae3-aaff-6b53438e8976-3
+00:21:01.851 --> 00:21:06.760
+bien conectado y el nivel de batería vale,
+aquí vemos.
+
+a3351ecf-76e5-4184-a2f2-ba6b8f6ea732-0
+00:21:08.760 --> 00:21:14.270
+Las señales de los sensores vemos que
+están bailando un poco,
+
+a3351ecf-76e5-4184-a2f2-ba6b8f6ea732-1
+00:21:14.270 --> 00:21:21.380
+pero hasta que no tengamos el dispositivo
+bien conectado al final como lo estoy
+
+a3351ecf-76e5-4184-a2f2-ba6b8f6ea732-2
+00:21:21.380 --> 00:21:26.268
+moviendo un poco, pues no, no,
+no son valores fiables,
+
+a3351ecf-76e5-4184-a2f2-ba6b8f6ea732-3
+00:21:26.268 --> 00:21:33.200
+pero tenemos aquí el la señal del GSR,
+aquí la señal del BBP de la frecuencia
+
+a3351ecf-76e5-4184-a2f2-ba6b8f6ea732-4
+00:21:33.200 --> 00:21:38.000
+cardíaca y aquí tenemos los 3 ejes del
+Acelergómetro.
+
+78e5c813-27bd-4ee1-9029-f56454e24b0e-0
+00:21:40.080 --> 00:21:45.282
+Aquí en la parte superior pues tenemos
+una leyenda de colores donde donde
+
+78e5c813-27bd-4ee1-9029-f56454e24b0e-1
+00:21:45.282 --> 00:21:48.867
+podemos ver pues la calidad de las de las
+señales,
+
+78e5c813-27bd-4ee1-9029-f56454e24b0e-2
+00:21:48.867 --> 00:21:54.351
+si la tenemos en verde significará que
+que tenemos una una calidad muy buena.
+
+78e5c813-27bd-4ee1-9029-f56454e24b0e-3
+00:21:54.351 --> 00:21:59.624
+Amarillo pues es una calidad buena,
+pero nosotros recomendamos llegar a la
+
+78e5c813-27bd-4ee1-9029-f56454e24b0e-4
+00:21:59.624 --> 00:22:00.960
+verde para obtener.
+
+7acee81b-d9b4-4647-99c7-3928b6a74a83-0
+00:22:01.520 --> 00:22:07.563
+Una una señal lo mejor posible roja es
+que pues es una calidad mala de señal.
+
+7acee81b-d9b4-4647-99c7-3928b6a74a83-1
+00:22:07.563 --> 00:22:11.670
+Un gris oscuro significa que la señal
+está saturada,
+
+7acee81b-d9b4-4647-99c7-3928b6a74a83-2
+00:22:11.670 --> 00:22:17.791
+pues por mal contacto de de los sensores
+y en gris pues que todavía no tenemos
+
+7acee81b-d9b4-4647-99c7-3928b6a74a83-3
+00:22:17.791 --> 00:22:21.665
+medidas.
+Esta esta leyenda de colores se aplica a
+
+7acee81b-d9b4-4647-99c7-3928b6a74a83-4
+00:22:21.665 --> 00:22:24.920
+las señales de GSRY de la frecuencia vale.
+
+ee7d684f-8875-4ac1-9766-848f43489317-0
+00:22:27.040 --> 00:22:32.658
+Muy bien voy a dejar de compartir un
+momentito porque os voy a explicar cómo
+
+ee7d684f-8875-4ac1-9766-848f43489317-1
+00:22:32.658 --> 00:22:36.745
+colocaros el dispositivo y así me veo un
+poquito mejor.
+
+ee7d684f-8875-4ac1-9766-848f43489317-2
+00:22:36.745 --> 00:22:42.144
+Vale para la la colocación del equipo es
+importante tener en cuenta si el
+
+ee7d684f-8875-4ac1-9766-848f43489317-3
+00:22:42.144 --> 00:22:44.480
+participante es diestro o zurdo.
+
+23089661-31f7-4103-8d73-65134c3a877f-0
+00:22:45.920 --> 00:22:51.453
+Nosotros lo que recomendamos es que el
+dispositivo se coloque en la mano no
+
+23089661-31f7-4103-8d73-65134c3a877f-1
+00:22:51.453 --> 00:22:55.094
+dominante,
+pues para intentar mitigar movimientos
+
+23089661-31f7-4103-8d73-65134c3a877f-2
+00:22:55.094 --> 00:22:59.608
+que que que puedan que puedan aparecer en
+el participante no,
+
+23089661-31f7-4103-8d73-65134c3a877f-3
+00:22:59.608 --> 00:23:04.122
+entonces lo que vamos a hacer es pues
+tenemos esta. Sí, vale,
+
+23089661-31f7-4103-8d73-65134c3a877f-4
+00:23:04.122 --> 00:23:08.200
+pues lo que podemos lo que vamos a hacer
+es abrir esta.
+
+901ed49a-0e42-435e-bd4b-ba8fcc3ac735-0
+00:23:08.880 --> 00:23:15.033
+Este pequeño esta pequeña cintita y lo
+que vamos a hacer es colocar el dedo
+
+901ed49a-0e42-435e-bd4b-ba8fcc3ac735-1
+00:23:15.033 --> 00:23:19.243
+índice en una persona diestra,
+en este caso Teresa,
+
+901ed49a-0e42-435e-bd4b-ba8fcc3ac735-2
+00:23:19.243 --> 00:23:25.639
+pues de su mano izquierda vamos a colocar
+el dedo índice sobre el sensor BBPY.
+
+901ed49a-0e42-435e-bd4b-ba8fcc3ac735-3
+00:23:25.639 --> 00:23:31.306
+Vamos a intentar que la ventanita
+transparente se cubra por completo.
+
+901ed49a-0e42-435e-bd4b-ba8fcc3ac735-4
+00:23:31.306 --> 00:23:35.760
+Luego vamos a colocar la segunda Falange
+de los dedos.
+
+15ca0f5d-d62e-4e80-8b41-1f2eb4fca584-0
+00:23:36.040 --> 00:23:42.417
+Índice y corazón en los dos sensores GSRY
+vamos a intentar que los dedos estén un
+
+15ca0f5d-d62e-4e80-8b41-1f2eb4fca584-1
+00:23:42.417 --> 00:23:48.328
+poquito separados si no les interesa,
+pues de esta manera efectivamente que
+
+15ca0f5d-d62e-4e80-8b41-1f2eb4fca584-2
+00:23:48.328 --> 00:23:54.862
+queden un poco separaditos los dedos y lo
+que vamos a hacer es con esta cinta y con
+
+15ca0f5d-d62e-4e80-8b41-1f2eb4fca584-3
+00:23:54.862 --> 00:24:01.395
+los dos palitos que que veis en la parte
+trasera. Pues enganchar. Eso es enganchar,
+
+15ca0f5d-d62e-4e80-8b41-1f2eb4fca584-4
+00:24:01.395 --> 00:24:05.439
+ajustar de forma que los dedos queden
+bien sujetos.
+
+e7a6479d-ff41-4321-9fd4-1e4e57509993-0
+00:24:05.960 --> 00:24:11.006
+Pero que pues como hemos dicho,
+tengan esa pequeña separación para
+
+e7a6479d-ff41-4321-9fd4-1e4e57509993-1
+00:24:11.006 --> 00:24:16.354
+obtener una buena calidad de señal.
+Lo que vamos a hacer va a ser pues
+
+e7a6479d-ff41-4321-9fd4-1e4e57509993-2
+00:24:16.354 --> 00:24:21.551
+colocar el sensor apoyado en la mesa
+efectivamente o sobre el muslo.
+
+e7a6479d-ff41-4321-9fd4-1e4e57509993-3
+00:24:21.551 --> 00:24:26.371
+Y simplemente pues que el participante
+esté tranquilo YY móvil.
+
+e7a6479d-ff41-4321-9fd4-1e4e57509993-4
+00:24:26.371 --> 00:24:32.623
+Si puede ser como habéis dicho, que bueno,
+queremos ver variaciones lo que sientan
+
+e7a6479d-ff41-4321-9fd4-1e4e57509993-5
+00:24:32.623 --> 00:24:33.000
+vaya.
+
+a5304819-a2b5-45ee-b295-bfd1924deff3-0
+00:24:33.760 --> 00:24:39.689
+Sí, depende un poco,
+pues de de vuestro caso de de muy bien,
+
+a5304819-a2b5-45ee-b295-bfd1924deff3-1
+00:24:39.689 --> 00:24:44.549
+pues la colocación del equipo es así de
+sencilla.
+
+a5304819-a2b5-45ee-b295-bfd1924deff3-2
+00:24:44.549 --> 00:24:52.617
+Voy a volver a compartir pantalla y vamos
+a ver qué es lo que se ve en el software
+
+a5304819-a2b5-45ee-b295-bfd1924deff3-3
+00:24:52.617 --> 00:24:57.672
+de grabación de señal. Vale,
+pues como hemos dicho,
+
+a5304819-a2b5-45ee-b295-bfd1924deff3-4
+00:24:57.672 --> 00:25:00.880
+aquí podemos ver la la señal del.
+
+6c74172b-532f-45fb-a114-a19d593843a9-0
+00:25:01.760 --> 00:25:06.417
+De los sensores GSR que vemos que está en
+color verde,
+
+6c74172b-532f-45fb-a114-a19d593843a9-1
+00:25:06.417 --> 00:25:13.446
+aquí podemos ver la un poquitín a través
+de estos botoncitos se puede ver se puede
+
+6c74172b-532f-45fb-a114-a19d593843a9-2
+00:25:13.446 --> 00:25:20.559
+ampliar un poco la la escala de la señal
+y pues podemos ver la frecuencia cardíaca,
+
+6c74172b-532f-45fb-a114-a19d593843a9-3
+00:25:20.559 --> 00:25:24.963
+la el, la,
+la actividad electrodérmica de la piel y
+
+6c74172b-532f-45fb-a114-a19d593843a9-4
+00:25:24.963 --> 00:25:28.520
+aquí el el acelerómetro, como hemos dicho.
+
+80fb3105-a630-4638-bbaf-56c74557695a-0
+00:25:29.440 --> 00:25:34.571
+Ahora mismo, pues bueno,
+no hay excesiva actividad porque pues
+
+80fb3105-a630-4638-bbaf-56c74557695a-1
+00:25:34.571 --> 00:25:37.911
+bueno,
+ahora estamos aquí en un ambiente
+
+80fb3105-a630-4638-bbaf-56c74557695a-2
+00:25:37.911 --> 00:25:41.821
+tranquilo, pero bueno,
+se pueden hacer pruebas,
+
+80fb3105-a630-4638-bbaf-56c74557695a-3
+00:25:41.821 --> 00:25:48.337
+por ejemplo de restas o alguna actividad
+que que ponga quizá en en un Estado un
+
+80fb3105-a630-4638-bbaf-56c74557695a-4
+00:25:48.337 --> 00:25:54.283
+poco más activo al participante,
+pues para ver una una actividad un poco
+
+80fb3105-a630-4638-bbaf-56c74557695a-5
+00:25:54.283 --> 00:25:56.320
+más que se aprecie mejor.
+
+e5a3c072-63b7-4d01-893a-2e57bea610f8-0
+00:25:57.320 --> 00:26:00.416
+Vale,
+pues una vez tenemos los sensores en
+
+e5a3c072-63b7-4d01-893a-2e57bea610f8-1
+00:26:00.416 --> 00:26:03.801
+verde,
+vamos a darle aquí a este botón que que
+
+e5a3c072-63b7-4d01-893a-2e57bea610f8-2
+00:26:03.801 --> 00:26:08.267
+dice launch y vamos a pasar a la ventana
+de studying process,
+
+e5a3c072-63b7-4d01-893a-2e57bea610f8-3
+00:26:08.267 --> 00:26:12.300
+que es donde vamos a hacer las
+grabaciones de la señal.
+
+e5a3c072-63b7-4d01-893a-2e57bea610f8-4
+00:26:12.300 --> 00:26:16.621
+Aquí a la izquierda,
+pues podemos ver los participantes que
+
+e5a3c072-63b7-4d01-893a-2e57bea610f8-5
+00:26:16.621 --> 00:26:22.599
+que tenemos en vuestro caso tendréis más
+de 1 y los equipos que también en vuestro
+
+e5a3c072-63b7-4d01-893a-2e57bea610f8-6
+00:26:22.599 --> 00:26:25.479
+caso tendréis más de 1 estos selectores.
+
+9f35b650-fbf2-4dd9-bf88-aa50b934cfa6-0
+00:26:26.040 --> 00:26:31.038
+Activan o desactivan las señales,
+pero simplemente para la visualización,
+
+9f35b650-fbf2-4dd9-bf88-aa50b934cfa6-1
+00:26:31.038 --> 00:26:34.685
+si en si, cuando configuramos el equipo.
+Por ejemplo,
+
+9f35b650-fbf2-4dd9-bf88-aa50b934cfa6-2
+00:26:34.685 --> 00:26:39.481
+aquí en las señales decidimos grabar el
+GSR, el BBPY, el acelerómetro.
+
+9f35b650-fbf2-4dd9-bf88-aa50b934cfa6-3
+00:26:39.481 --> 00:26:42.588
+Aquí aunque las deseleccionemos,
+por ejemplo,
+
+9f35b650-fbf2-4dd9-bf88-aa50b934cfa6-4
+00:26:42.588 --> 00:26:46.168
+esta señal del acelerómetro se va a
+seguir grabando.
+
+9f35b650-fbf2-4dd9-bf88-aa50b934cfa6-5
+00:26:46.168 --> 00:26:48.600
+Esto solo afecta a la visualización.
+
+4d393d0d-84f6-41ec-9cf7-020c33241a06-0
+00:26:51.160 --> 00:26:55.716
+Vale por aquí arriba,
+pues de nuevo tenemos información del
+
+4d393d0d-84f6-41ec-9cf7-020c33241a06-1
+00:26:55.716 --> 00:27:01.791
+participante del equipo del Estado de
+conectividad y de la batería aquí arriba,
+
+4d393d0d-84f6-41ec-9cf7-020c33241a06-2
+00:27:01.791 --> 00:27:07.031
+pues tenemos los botoncitos que nos van a
+permitir empezar a grabar,
+
+4d393d0d-84f6-41ec-9cf7-020c33241a06-3
+00:27:07.031 --> 00:27:11.436
+que en mi caso ahora vamos a hacer una
+pequeña grabación,
+
+4d393d0d-84f6-41ec-9cf7-020c33241a06-4
+00:27:11.436 --> 00:27:17.360
+el nivel de de grabación en el que
+estamos y el tiempo total de de grabación.
+
+2734a8af-8237-42b0-a9c8-67ff101a96d7-0
+00:27:19.600 --> 00:27:26.008
+Vamos a empezar una grabación aunque la
+la señal no esté todavía verde.
+
+2734a8af-8237-42b0-a9c8-67ff101a96d7-1
+00:27:26.008 --> 00:27:32.061
+Vamos a grabar un poquito para para luego
+poder explicar los datos,
+
+2734a8af-8237-42b0-a9c8-67ff101a96d7-2
+00:27:32.061 --> 00:27:38.826
+la estructura de los datos que se
+exporten y voy a explicar las señales que
+
+2734a8af-8237-42b0-a9c8-67ff101a96d7-3
+00:27:38.826 --> 00:27:44.077
+que se ven aquí.
+Esta primera señal corresponde a el g s R
+
+2734a8af-8237-42b0-a9c8-67ff101a96d7-4
+00:27:44.077 --> 00:27:45.680
+a la señal de GSR.
+
+1b2eb787-d908-4577-80f7-e99dc8a33f6e-0
+00:27:45.760 --> 00:27:51.853
+Tónica que hace referencia a un Estado un
+poco de de activación. Perdón,
+
+1b2eb787-d908-4577-80f7-e99dc8a33f6e-1
+00:27:51.853 --> 00:27:58.198
+esta es la segunda de activación
+fisiológica general un poco a largo plazo.
+
+1b2eb787-d908-4577-80f7-e99dc8a33f6e-2
+00:27:58.198 --> 00:28:04.041
+¿Y en esta, qué es la fásica?
+Pues nos permite ver quizá algún cambio
+
+1b2eb787-d908-4577-80f7-e99dc8a33f6e-3
+00:28:04.041 --> 00:28:10.386
+en la señal más particular en el tiempo o
+o debido a algún estímulo que que
+
+1b2eb787-d908-4577-80f7-e99dc8a33f6e-4
+00:28:10.386 --> 00:28:14.559
+vosotros decidáis implementar en vuestro
+estudio.
+
+813ccd52-491e-466f-8f8e-49d393093c43-0
+00:28:14.840 --> 00:28:21.908
+Esto es solo a nivel de visualización,
+porque luego la exportación de los datos
+
+813ccd52-491e-466f-8f8e-49d393093c43-1
+00:28:21.908 --> 00:28:27.829
+será una una señal conjunta.
+Luego aquí pues tenemos la frecuencia
+
+813ccd52-491e-466f-8f8e-49d393093c43-2
+00:28:27.829 --> 00:28:33.837
+cardíaca que se ve en a través del sensor
+VVPY. Aquí tenemos, pues,
+
+813ccd52-491e-466f-8f8e-49d393093c43-3
+00:28:33.837 --> 00:28:36.400
+las señales del acelerómetro.
+
+4bbede53-2e95-472d-8c79-cea5ef43a78e-0
+00:28:38.680 --> 00:28:41.539
+Bueno,
+ya tenemos un minutillo de grabación.
+
+4bbede53-2e95-472d-8c79-cea5ef43a78e-1
+00:28:41.539 --> 00:28:44.525
+Bueno,
+voy a explicar también estos marcadores
+
+4bbede53-2e95-472d-8c79-cea5ef43a78e-2
+00:28:44.525 --> 00:28:48.083
+que tenemos aquí,
+que ahora en un ratito voy a explicar
+
+4bbede53-2e95-472d-8c79-cea5ef43a78e-3
+00:28:48.083 --> 00:28:52.721
+cómo cómo se pueden configurar por si
+quisieseis marcar algún evento o o
+
+4bbede53-2e95-472d-8c79-cea5ef43a78e-4
+00:28:52.721 --> 00:28:57.359
+simplemente introducir algún marcador en
+la señal para identificar algo.
+
+4bbede53-2e95-472d-8c79-cea5ef43a78e-5
+00:28:57.359 --> 00:29:00.599
+Pues lo podéis hacer desde aquí,
+pues por ejemplo.
+
+39a437eb-9c4e-4f3f-aa6e-81c386f7c6f7-0
+00:29:02.280 --> 00:29:08.078
+Voy a meter unos cuantos,
+aunque ahora mismo estos como estamos
+
+39a437eb-9c4e-4f3f-aa6e-81c386f7c6f7-1
+00:29:08.078 --> 00:29:15.418
+usando un dispositivo de de bios señales,
+pues estos marcadores se usan más para
+
+39a437eb-9c4e-4f3f-aa6e-81c386f7c6f7-2
+00:29:15.418 --> 00:29:19.405
+EEG,
+pero para así poder explicar los datos
+
+39a437eb-9c4e-4f3f-aa6e-81c386f7c6f7-3
+00:29:19.405 --> 00:29:24.388
+exportados. Vale,
+pues voy a parar la grabación, vale,
+
+39a437eb-9c4e-4f3f-aa6e-81c386f7c6f7-4
+00:29:24.388 --> 00:29:27.559
+la grabación está al cien por cien.
+
+ab71884c-1e24-46f1-8bbe-9259d8cc5139-0
+00:29:28.440 --> 00:29:35.595
+Ya tendríamos nuestra grabación lista y
+ya me lo puedo quitar. Efectivamente,
+
+ab71884c-1e24-46f1-8bbe-9259d8cc5139-1
+00:29:35.595 --> 00:29:41.924
+para quitarlo es simplemente quitar el la
+cintita y listo. Muy bien.
+
+ab71884c-1e24-46f1-8bbe-9259d8cc5139-2
+00:29:41.924 --> 00:29:49.538
+Nos vamos a ir a a la pantalla principal.
+De nuevo le damos aquí a home y volvemos
+
+ab71884c-1e24-46f1-8bbe-9259d8cc5139-3
+00:29:49.538 --> 00:29:54.400
+a la pantalla principal del software.
+Ahora vamos a.
+
+3c7bbfaa-3faf-470b-b8de-49290dd31001-0
+00:29:56.080 --> 00:30:02.212
+A a ir aquí a la pantalla de settings y
+vamos a explicar un poco lo que os acabo
+
+3c7bbfaa-3faf-470b-b8de-49290dd31001-1
+00:30:02.212 --> 00:30:08.420
+de mencionar de los marcadores y un par
+de selectores más que que afectan a a a a
+
+3c7bbfaa-3faf-470b-b8de-49290dd31001-2
+00:30:08.420 --> 00:30:13.114
+la configuración de de cómo vamos a
+exportar los datos. Vale,
+
+3c7bbfaa-3faf-470b-b8de-49290dd31001-3
+00:30:13.114 --> 00:30:19.171
+pues aquí en este primer módulo podemos
+seleccionar cómo queremos que los datos
+
+3c7bbfaa-3faf-470b-b8de-49290dd31001-4
+00:30:19.171 --> 00:30:20.080
+se exporten.
+
+1e225046-6590-4b4d-892a-9c438eb962e2-0
+00:30:22.400 --> 00:30:27.256
+En CSV el el ring se pueden exportar los
+datos.
+
+1e225046-6590-4b4d-892a-9c438eb962e2-1
+00:30:27.256 --> 00:30:34.944
+En CSVY se pueden hacer en formato full o
+en formato lite. El formato full,
+
+1e225046-6590-4b4d-892a-9c438eb962e2-2
+00:30:34.944 --> 00:30:42.532
+pues en este caso sirve para normalmente
+es el usado si queremos hacer una
+
+1e225046-6590-4b4d-892a-9c438eb962e2-3
+00:30:42.532 --> 00:30:49.512
+sincronización de de distintos
+dispositivos porque todas las señales
+
+1e225046-6590-4b4d-892a-9c438eb962e2-4
+00:30:49.512 --> 00:30:50.119
+están.
+
+77f1901e-b19e-4e5c-a444-e03e7819a05e-0
+00:30:51.280 --> 00:30:57.768
+Alineadas en un mismo instante inicial.
+Entonces si hay alguna alguna pérdida de
+
+77f1901e-b19e-4e5c-a444-e03e7819a05e-1
+00:30:57.768 --> 00:31:01.694
+datos,
+pues con este formato se puede ajustar un
+
+77f1901e-b19e-4e5c-a444-e03e7819a05e-2
+00:31:01.694 --> 00:31:05.699
+poco mejor.
+Y en el en el CSV Lite pues es el que
+
+77f1901e-b19e-4e5c-a444-e03e7819a05e-3
+00:31:05.699 --> 00:31:09.224
+recomendamos,
+pues para para investigación,
+
+77f1901e-b19e-4e5c-a444-e03e7819a05e-4
+00:31:09.224 --> 00:31:14.751
+porque ahí nos va a proporcionar
+información más valiosa en cuanto a
+
+77f1901e-b19e-4e5c-a444-e03e7819a05e-5
+00:31:14.751 --> 00:31:21.000
+cuándo se han recibido los los las
+muestras de datos y cuándo se han grabado.
+
+121f871b-4bbe-496d-87a2-fbd2aeb3b014-0
+00:31:22.400 --> 00:31:25.737
+Entonces,
+sobre los los marcadores del que he
+
+121f871b-4bbe-496d-87a2-fbd2aeb3b014-1
+00:31:25.737 --> 00:31:30.597
+comentado en la grabación,
+aquí es donde se pueden configurar para
+
+121f871b-4bbe-496d-87a2-fbd2aeb3b014-2
+00:31:30.597 --> 00:31:35.893
+sí, Pablo, Luis Pablo, perdón, sí,
+es que no sé si te he entendido bien.
+
+121f871b-4bbe-496d-87a2-fbd2aeb3b014-3
+00:31:35.893 --> 00:31:39.520
+¿O sea,
+recomendáis usar el CSV lite entendido en
+
+121f871b-4bbe-496d-87a2-fbd2aeb3b014-4
+00:31:39.520 --> 00:31:43.728
+vez del CSV full?
+No me quedó muy claro cuál era la razón
+
+121f871b-4bbe-496d-87a2-fbd2aeb3b014-5
+00:31:43.728 --> 00:31:48.008
+de preferir ese,
+pero da la impresión de que el full sería
+
+121f871b-4bbe-496d-87a2-fbd2aeb3b014-6
+00:31:48.008 --> 00:31:50.040
+mejor por como está escrito.
+
+03b5b303-d739-4aff-b0b6-49316a98e5c0-0
+00:31:50.800 --> 00:31:54.309
+Sí,
+en el CSUVIT lo beneficioso de este
+
+03b5b303-d739-4aff-b0b6-49316a98e5c0-1
+00:31:54.309 --> 00:32:01.239
+formato es que vais a tener información
+sobre cuándo se ha se han recibido las
+
+03b5b303-d739-4aff-b0b6-49316a98e5c0-2
+00:32:01.239 --> 00:32:05.537
+muestras de las señales y cuándo se han
+grabado.
+
+03b5b303-d739-4aff-b0b6-49316a98e5c0-3
+00:32:05.537 --> 00:32:12.468
+¿Entonces esto os va a permitir hacer una
+representación y análisis posterior?
+
+03b5b303-d739-4aff-b0b6-49316a98e5c0-4
+00:32:12.468 --> 00:32:18.960
+Pues con más detalle en el zoom no
+tendréis estos estos valores o K vale.
+
+3007527b-a086-4bde-af10-4131a19745b2-0
+00:32:20.360 --> 00:32:25.989
+¿Simplemente que el nombre parece, o sea,
+entonces parece que es más full el C sub
+
+3007527b-a086-4bde-af10-4131a19745b2-1
+00:32:25.989 --> 00:32:29.991
+elite que el C sub de full? Sí, sí,
+tiene más información,
+
+3007527b-a086-4bde-af10-4131a19745b2-2
+00:32:29.991 --> 00:32:35.147
+si es lo que estoy entendiendo, sí,
+gracias por decirlo lo apunto para para
+
+3007527b-a086-4bde-af10-4131a19745b2-3
+00:32:35.147 --> 00:32:38.742
+comentarlo internamente por gracias por
+el feedback.
+
+3007527b-a086-4bde-af10-4131a19745b2-4
+00:32:38.742 --> 00:32:44.371
+Básicamente con el full lo que vais a ver
+es no vais a tener todos los Team stamps
+
+3007527b-a086-4bde-af10-4131a19745b2-5
+00:32:44.371 --> 00:32:47.560
+en los que los datos se han enviado y
+grabado.
+
+5d97cad6-ed9e-41c1-b996-46b5caf61813-0
+00:32:47.920 --> 00:32:51.292
+Pero yo creo que para vosotros también
+puede ser valioso,
+
+5d97cad6-ed9e-41c1-b996-46b5caf61813-1
+00:32:51.292 --> 00:32:56.001
+porque al tener 3 equipos conectados a la
+vez, eran 3 los vuestros. ¿Sí, verdad?
+
+5d97cad6-ed9e-41c1-b996-46b5caf61813-2
+00:32:56.001 --> 00:32:58.792
+Vale,
+pues en vuestro caso lo que vais a ver es
+
+5d97cad6-ed9e-41c1-b996-46b5caf61813-3
+00:32:58.792 --> 00:33:03.444
+básicamente que no todos los anillos van
+a empezar a grabar a la vez. Entonces,
+
+5d97cad6-ed9e-41c1-b996-46b5caf61813-4
+00:33:03.444 --> 00:33:07.688
+cuando tengáis esos datos exportados,
+vais a encontrar una un relleno de
+
+5d97cad6-ed9e-41c1-b996-46b5caf61813-5
+00:33:07.688 --> 00:33:10.712
+muestras con 1 n a n.
+¿Qué significa not tan Amber?
+
+5d97cad6-ed9e-41c1-b996-46b5caf61813-6
+00:33:10.712 --> 00:33:15.480
+Entonces lo que vais a hacer es tenerlos
+todos alineados en los mismos tiempos y.
+
+3c5dcdf1-31b4-464a-95af-7ff39abdba5a-0
+00:33:15.840 --> 00:33:20.554
+¿Los huecos, esos rellenados con estos,
+EH? Con estos valores no numéricos.
+
+3c5dcdf1-31b4-464a-95af-7ff39abdba5a-1
+00:33:20.554 --> 00:33:24.710
+Entonces así sí que los vais a tener
+todos sincronizados a la vez,
+
+3c5dcdf1-31b4-464a-95af-7ff39abdba5a-2
+00:33:24.710 --> 00:33:27.625
+no sé si me he explicado. Exacto,
+con el zoom,
+
+3c5dcdf1-31b4-464a-95af-7ff39abdba5a-3
+00:33:27.625 --> 00:33:32.029
+para vosotros será más fácil alinearlo,
+pero siempre explicamos en las
+
+3c5dcdf1-31b4-464a-95af-7ff39abdba5a-4
+00:33:32.029 --> 00:33:35.441
+formaciones el el lite y es el que
+solemos recomendar,
+
+3c5dcdf1-31b4-464a-95af-7ff39abdba5a-5
+00:33:35.441 --> 00:33:40.155
+porque ahí vais a tener todos los
+FaceTime asociados a cuando se ha mandado
+
+3c5dcdf1-31b4-464a-95af-7ff39abdba5a-6
+00:33:40.155 --> 00:33:43.319
+esta muestra,
+cuando realmente se ha grabado en el
+
+3c5dcdf1-31b4-464a-95af-7ff39abdba5a-7
+00:33:43.319 --> 00:33:44.560
+ordenador, etcétera.
+
+48e41ae4-e17c-4ca3-ac2b-652bfdc3fa5f-0
+00:33:45.200 --> 00:33:49.000
+Pero vaya,
+que podéis exportarlos en los dos
+
+48e41ae4-e17c-4ca3-ac2b-652bfdc3fa5f-1
+00:33:49.000 --> 00:33:53.223
+formatos,
+utilizar los dos y escoger el que mejor
+
+48e41ae4-e17c-4ca3-ac2b-652bfdc3fa5f-2
+00:33:53.223 --> 00:33:57.108
+os venga. ¿Vale?
+Pues continúo por donde iba.
+
+48e41ae4-e17c-4ca3-ac2b-652bfdc3fa5f-3
+00:33:57.108 --> 00:34:03.865
+Los user markers que hemos visto cuando
+hemos grabado las señales que los hemos
+
+48e41ae4-e17c-4ca3-ac2b-652bfdc3fa5f-4
+00:34:03.865 --> 00:34:10.959
+introducido se configuran aquí. Para ello,
+pues tenéis que seleccionar el número de
+
+48e41ae4-e17c-4ca3-ac2b-652bfdc3fa5f-5
+00:34:10.959 --> 00:34:13.239
+marcadores que que queréis.
+
+3fd3bb41-61aa-4adb-a695-1642a6ab5ae5-0
+00:34:14.000 --> 00:34:19.661
+Configurar y tendréis que asociar una
+tecla del teclado con 1,
+
+3fd3bb41-61aa-4adb-a695-1642a6ab5ae5-1
+00:34:19.661 --> 00:34:24.964
+1 etiqueta para identificar,
+pues ese evento en este caso,
+
+3fd3bb41-61aa-4adb-a695-1642a6ab5ae5-2
+00:34:24.964 --> 00:34:30.176
+pues yo tengo estos,
+si hacemos clic en SAVE config y los
+
+3fd3bb41-61aa-4adb-a695-1642a6ab5ae5-3
+00:34:30.176 --> 00:34:34.760
+marcadores,
+pues se habrán guardado correctamente.
+
+9de34aaa-af74-488e-99fb-3e41788c3fec-0
+00:34:36.520 --> 00:34:41.148
+Luego para hacer el streaming de de de
+eventos por LSL,
+
+9de34aaa-af74-488e-99fb-3e41788c3fec-1
+00:34:41.148 --> 00:34:45.281
+pues lo tendríamos que seleccionar aquí.
+Y bueno,
+
+9de34aaa-af74-488e-99fb-3e41788c3fec-2
+00:34:45.281 --> 00:34:51.233
+este módulo que se llama Home Lite es
+simplemente un módulo de software
+
+9de34aaa-af74-488e-99fb-3e41788c3fec-3
+00:34:51.233 --> 00:34:57.680
+reciente y que simplemente se usa para
+para. ¿Es como un grabador start STOP,
+
+9de34aaa-af74-488e-99fb-3e41788c3fec-4
+00:34:57.680 --> 00:35:01.483
+pero es para otros dispositivos de big
+brain,
+
+9de34aaa-af74-488e-99fb-3e41788c3fec-5
+00:35:01.483 --> 00:35:05.119
+entonces para vosotros esto este módulo
+no?
+
+0c1b6207-3dff-4a9b-bfb7-4d3cf9b2c3fe-0
+00:35:05.560 --> 00:35:13.773
+No, no lo vais a necesitar muy bien.
+Dicho esto, pues vamos a a ir al a la sí,
+
+0c1b6207-3dff-4a9b-bfb7-4d3cf9b2c3fe-1
+00:35:13.773 --> 00:35:18.763
+sí, bueno,
+si puedes volver a la A la anterior.
+
+0c1b6207-3dff-4a9b-bfb7-4d3cf9b2c3fe-2
+00:35:18.763 --> 00:35:27.392
+No he entendido muy bien estos labels que
+ahí Joe Clenshing ICE close esto hay una
+
+0c1b6207-3dff-4a9b-bfb7-4d3cf9b2c3fe-3
+00:35:27.392 --> 00:35:29.160
+lista definida o.
+
+56dd29e3-73e6-4b3e-a9a2-21c8c40c5c3c-0
+00:35:30.240 --> 00:35:34.096
+No,
+esto lo lo podéis customizar a vuestro
+
+56dd29e3-73e6-4b3e-a9a2-21c8c40c5c3c-1
+00:35:34.096 --> 00:35:40.105
+gusto. Igual para justo para esta demo,
+pues no son los indicados,
+
+56dd29e3-73e6-4b3e-a9a2-21c8c40c5c3c-2
+00:35:40.105 --> 00:35:47.550
+porque estas estos marcadores los usamos
+cuando grabamos EEG electroencefalograma.
+
+56dd29e3-73e6-4b3e-a9a2-21c8c40c5c3c-3
+00:35:47.550 --> 00:35:53.379
+Entonces pues esto nos ayuda,
+pues a ver distintos hacer como un
+
+56dd29e3-73e6-4b3e-a9a2-21c8c40c5c3c-4
+00:35:53.379 --> 00:35:59.120
+pequeño test de artefactos.
+Estos marcadores son completamente.
+
+8fa99db5-af3f-4212-a798-8faebf08165d-0
+00:35:59.840 --> 00:36:05.103
+¿Customizables podéis esto?
+Lo podéis escribir vosotros como queráis.
+
+8fa99db5-af3f-4212-a798-8faebf08165d-1
+00:36:05.103 --> 00:36:09.239
+Por ejemplo,
+openize y simplemente es una una etiqueta
+
+8fa99db5-af3f-4212-a798-8faebf08165d-2
+00:36:09.239 --> 00:36:15.330
+que os va a servir para identificarlo.
+Nada más podéis introducirlos como lo que
+
+8fa99db5-af3f-4212-a798-8faebf08165d-3
+00:36:15.330 --> 00:36:19.691
+vosotros necesitéis para vuestro estudio
+si, por ejemplo,
+
+8fa99db5-af3f-4212-a798-8faebf08165d-4
+00:36:19.691 --> 00:36:23.000
+imaginaros que no sé qué queréis
+presentar.
+
+eccf3022-d103-4871-9e09-101b7c06bbdb-0
+00:36:23.400 --> 00:36:28.720
+Que que vais a hacer un tipo de cuestión,
+no tenéis unas un cuestionario,
+
+eccf3022-d103-4871-9e09-101b7c06bbdb-1
+00:36:28.720 --> 00:36:34.184
+pues cuestionario 1 y queréis ver cómo
+reacciona el participante justamente
+
+eccf3022-d103-4871-9e09-101b7c06bbdb-2
+00:36:34.184 --> 00:36:37.923
+cuando le has hecho la pregunta,
+pues te pones Q 1,
+
+eccf3022-d103-4871-9e09-101b7c06bbdb-3
+00:36:37.923 --> 00:36:42.884
+por ejemplo de cuestión 1 y lo puedes
+marcar como como investigador.
+
+eccf3022-d103-4871-9e09-101b7c06bbdb-4
+00:36:42.884 --> 00:36:47.917
+Yo creo que por ejemplo, podría ser,
+depende de cada 1. Vale, genial.
+
+eccf3022-d103-4871-9e09-101b7c06bbdb-5
+00:36:47.917 --> 00:36:51.800
+Gracias por la pregunta.
+¿Podemos continuar entonces?
+
+af6a1ecc-d7c6-42e6-a2f9-e2db0ca4d53f-0
+00:36:53.200 --> 00:36:59.040
+Vamos al al data manager, a esta,
+a esta ventana de aquí que se llama data
+
+af6a1ecc-d7c6-42e6-a2f9-e2db0ca4d53f-1
+00:36:59.040 --> 00:37:02.934
+Manager,
+donde vamos a poder ver pues un poco las
+
+af6a1ecc-d7c6-42e6-a2f9-e2db0ca4d53f-2
+00:37:02.934 --> 00:37:07.839
+rutas que tenemos en nuestro ordenador.
+En nuestro caso, pues.
+
+a74f51a1-7f37-421d-8220-afb6eacaa4a0-0
+00:37:09.400 --> 00:37:14.939
+Vemos que esta es la ruta que habíamos
+configurado al inicio en la en la ventana
+
+a74f51a1-7f37-421d-8220-afb6eacaa4a0-1
+00:37:14.939 --> 00:37:20.274
+de recording y aquí vemos pues la carpeta
+con nuestro dataset que la habíamos
+
+a74f51a1-7f37-421d-8220-afb6eacaa4a0-2
+00:37:20.274 --> 00:37:25.813
+llamado demo uva y aquí tenemos nuestro
+participante cero que es el que habíamos
+
+a74f51a1-7f37-421d-8220-afb6eacaa4a0-3
+00:37:25.813 --> 00:37:31.148
+el que habíamos establecido al inicio.
+En la pantalla de recording tenemos la
+
+a74f51a1-7f37-421d-8220-afb6eacaa4a0-4
+00:37:31.148 --> 00:37:33.200
+primera sesión y aquí tenemos.
+
+4f8f723e-fb40-49d3-b585-0c1a53f0fdc9-0
+00:37:33.560 --> 00:37:38.548
+Un archivo. BBT,
+que es donde se ha guardado la grabación
+
+4f8f723e-fb40-49d3-b585-0c1a53f0fdc9-1
+00:37:38.548 --> 00:37:43.364
+de la de la señal.
+Aquí en la parte derecha de la de la
+
+4f8f723e-fb40-49d3-b585-0c1a53f0fdc9-2
+00:37:43.364 --> 00:37:50.674
+ventana, pues tenemos esta otra ventanita,
+este otro módulo en el que podemos ver un
+
+4f8f723e-fb40-49d3-b585-0c1a53f0fdc9-3
+00:37:50.674 --> 00:37:56.694
+tick verde en este icono de la mano.
+Esto significa que hemos grabado
+
+4f8f723e-fb40-49d3-b585-0c1a53f0fdc9-4
+00:37:56.694 --> 00:38:01.080
+bioseñales, que es lo que grabamos con sí,
+perdón.
+
+261335bd-c946-4b9b-878a-27d5d0d3335c-0
+00:38:02.360 --> 00:38:08.436
+¿Bueno, perdón, que no nada, vale, vamos,
+sí, no te preocupes,
+
+261335bd-c946-4b9b-878a-27d5d0d3335c-1
+00:38:08.436 --> 00:38:15.960
+pues aquí este este ticlo qué significa?
+¿Es? Pues que hemos grabado señales.
+
+ffaec7fe-4b7f-4560-b934-e9e79b1842a8-0
+00:38:16.320 --> 00:38:21.411
+¿Que pues y que se ha grabado
+correctamente en el dispositivo y aquí
+
+ffaec7fe-4b7f-4560-b934-e9e79b1842a8-1
+00:38:21.411 --> 00:38:25.765
+vemos una Cruz porque este icono se
+refiere a equipos EEG,
+
+ffaec7fe-4b7f-4560-b934-e9e79b1842a8-2
+00:38:25.765 --> 00:38:31.669
+pues que puede haber casos en los que
+otros casos en los que se sincronice este
+
+ffaec7fe-4b7f-4560-b934-e9e79b1842a8-3
+00:38:31.669 --> 00:38:36.835
+Rin con por ejemplo un equipo de EGY se
+pueden ver ambas grabaciones?
+
+ffaec7fe-4b7f-4560-b934-e9e79b1842a8-4
+00:38:36.835 --> 00:38:41.115
+En nuestro caso pues como solo hemos
+grabado con el ring,
+
+ffaec7fe-4b7f-4560-b934-e9e79b1842a8-5
+00:38:41.115 --> 00:38:43.920
+solo tenemos señales de de bios señal.
+
+6a7dc061-ac84-42e7-a7d2-6701aa8a216b-0
+00:38:46.560 --> 00:38:54.067
+Sí, estoy mirando en nuestro, o sea,
+hemos estado grabando nosotros también a
+
+6a7dc061-ac84-42e7-a7d2-6701aa8a216b-1
+00:38:54.067 --> 00:38:59.168
+la vez que vosotras no sé si se ve, Uy,
+se va a ver,
+
+6a7dc061-ac84-42e7-a7d2-6701aa8a216b-2
+00:38:59.168 --> 00:39:05.520
+voy a dejar de compartir para verlo un
+poco más en grande. ¿Vale,
+
+6a7dc061-ac84-42e7-a7d2-6701aa8a216b-3
+00:39:05.520 --> 00:39:12.161
+os aparece un icono rojo? No, no, vale,
+sí, eso es lo que significa.
+
+6a7dc061-ac84-42e7-a7d2-6701aa8a216b-4
+00:39:12.161 --> 00:39:14.759
+Es que no sé si a lo mejor.
+
+524972aa-7a0e-468a-bcef-6922b825bcdb-0
+00:39:15.240 --> 00:39:20.717
+¿No lo explica del todo bien,
+pero al inicio tú puedes seleccionar si
+
+524972aa-7a0e-468a-bcef-6922b825bcdb-1
+00:39:20.717 --> 00:39:26.978
+quieres grabar en la S d o no recuerdas?
+¿Si tú la has sí la puse, puse que sí,
+
+524972aa-7a0e-468a-bcef-6922b825bcdb-2
+00:39:26.978 --> 00:39:30.734
+vale,
+y has introducido la SD en el equipo? Sí,
+
+524972aa-7a0e-468a-bcef-6922b825bcdb-3
+00:39:30.734 --> 00:39:34.256
+vale,
+vale muy bien esto lo que significa es
+
+524972aa-7a0e-468a-bcef-6922b825bcdb-4
+00:39:34.256 --> 00:39:40.360
+que si a lo mejor si pones el ratón
+encima te pondrá una pequeña etiqueta que
+
+524972aa-7a0e-468a-bcef-6922b825bcdb-5
+00:39:40.360 --> 00:39:42.160
+dirá algo así como que.
+
+73f60a4d-36e2-4e24-9b2a-80464f1d0570-0
+00:39:42.480 --> 00:39:47.113
+Se ha grabado el equipo correctamente,
+pero no se ha importado la SD.
+
+73f60a4d-36e2-4e24-9b2a-80464f1d0570-1
+00:39:47.113 --> 00:39:50.820
+Algo así puede ser, vale,
+pues eso es lo que significa.
+
+73f60a4d-36e2-4e24-9b2a-80464f1d0570-2
+00:39:50.820 --> 00:39:55.387
+Es que se ha grabado, pues la señal,
+el backup de la señal en la SD,
+
+73f60a4d-36e2-4e24-9b2a-80464f1d0570-3
+00:39:55.387 --> 00:40:00.286
+pero que todavía no la has importado.
+Entonces si quieres, ahora explico,
+
+73f60a4d-36e2-4e24-9b2a-80464f1d0570-4
+00:40:00.286 --> 00:40:04.920
+explico cómo cómo se puede hacer eso.
+Voy a volver a compartir y así.
+
+55dc6a09-6023-4248-8716-e231ea65af84-0
+00:40:05.400 --> 00:40:09.023
+Lo explicamos.
+¿Por qué a mí me aparece esta este icono
+
+55dc6a09-6023-4248-8716-e231ea65af84-1
+00:40:09.023 --> 00:40:12.646
+verde como un tick?
+¿Porque yo no he seleccionado en la
+
+55dc6a09-6023-4248-8716-e231ea65af84-2
+00:40:12.646 --> 00:40:16.787
+ventanita de Recording,
+yo no he seleccionado que se grabase en
+
+55dc6a09-6023-4248-8716-e231ea65af84-3
+00:40:16.787 --> 00:40:19.893
+la SD,
+entonces no me aparece el icono de la de
+
+55dc6a09-6023-4248-8716-e231ea65af84-4
+00:40:19.893 --> 00:40:25.004
+la micro SD, es simplemente por esto,
+vale? Voy a explicar estos 3 botoncitos.
+
+55dc6a09-6023-4248-8716-e231ea65af84-5
+00:40:25.004 --> 00:40:29.857
+El primero es un ojo que nos permite
+visualizar las grabaciones dentro del
+
+55dc6a09-6023-4248-8716-e231ea65af84-6
+00:40:29.857 --> 00:40:30.440
+software.
+
+13847493-7864-4f22-9045-6871a75903d1-0
+00:40:32.080 --> 00:40:36.548
+Y pues nada,
+aquí podemos ver los 5 canales, el GSR,
+
+13847493-7864-4f22-9045-6871a75903d1-1
+00:40:36.548 --> 00:40:42.703
+el, la frecuencia cardíaca, el BBPY,
+las 3 señales del del Acelerómetro.
+
+13847493-7864-4f22-9045-6871a75903d1-2
+00:40:42.703 --> 00:40:47.256
+Aquí podemos ver, pues las, las señales,
+los eventos,
+
+13847493-7864-4f22-9045-6871a75903d1-3
+00:40:47.256 --> 00:40:53.917
+que si avanzamos un poco en el tiempo,
+también veremos como líneas verticales.
+
+13847493-7864-4f22-9045-6871a75903d1-4
+00:40:53.917 --> 00:40:55.520
+A ver si está aquí.
+
+646d3960-56ba-4146-8551-679e146db14c-0
+00:40:57.880 --> 00:41:02.663
+Aquí están, por ejemplo vemos los 3,
+los 3 marcadores que que hemos
+
+646d3960-56ba-4146-8551-679e146db14c-1
+00:41:02.663 --> 00:41:08.150
+introducido en las señales se ven en en
+secciones de 7 segundos y pues bueno,
+
+646d3960-56ba-4146-8551-679e146db14c-2
+00:41:08.150 --> 00:41:13.286
+se puede modificar un poco aquí la
+visualización de de cómo se ven estas
+
+646d3960-56ba-4146-8551-679e146db14c-3
+00:41:13.286 --> 00:41:16.733
+señales.
+Esto es simplemente pues para poder ver
+
+646d3960-56ba-4146-8551-679e146db14c-4
+00:41:16.733 --> 00:41:20.040
+las grabaciones desde dentro del del
+software.
+
+cad63f7f-fe87-4aba-85aa-b3b2b567c1f7-0
+00:41:21.280 --> 00:41:28.338
+El siguiente botón va a ser el que nos va
+a permitir importar la el contenido de la
+
+cad63f7f-fe87-4aba-85aa-b3b2b567c1f7-1
+00:41:28.338 --> 00:41:32.371
+micro SD.
+Entonces si quieres puedes probar a a
+
+cad63f7f-fe87-4aba-85aa-b3b2b567c1f7-2
+00:41:32.371 --> 00:41:36.740
+hacer clic aquí y el el hago no, no,
+perdón, claro,
+
+cad63f7f-fe87-4aba-85aa-b3b2b567c1f7-3
+00:41:36.740 --> 00:41:43.210
+lo que tendrás que hacer te lo explico
+por si lo quieres hacer más adelante,
+
+cad63f7f-fe87-4aba-85aa-b3b2b567c1f7-4
+00:41:43.210 --> 00:41:48.000
+lo que tendrás que hacer es sacar la SD
+del dispositivo.
+
+1fc78153-b385-4dfc-8e06-0ed14bbb7e0e-0
+00:41:48.320 --> 00:41:53.594
+Y conectarla a tu ordenador.
+No sé si tiene un puerto para micro SD,
+
+1fc78153-b385-4dfc-8e06-0ed14bbb7e0e-1
+00:41:53.594 --> 00:41:58.563
+para adaptador de S D o si no necesitarás.
+Sí creo que sí. Vale,
+
+1fc78153-b385-4dfc-8e06-0ed14bbb7e0e-2
+00:41:58.563 --> 00:42:04.755
+si no lo que puedes hacer es conectar la
+S D a 1 pendrive que tenga una ranurita
+
+1fc78153-b385-4dfc-8e06-0ed14bbb7e0e-3
+00:42:04.755 --> 00:42:08.883
+para micro SDSY.
+La conectas a un puerto USB normal y
+
+1fc78153-b385-4dfc-8e06-0ed14bbb7e0e-4
+00:42:08.883 --> 00:42:12.400
+entonces el tu portátil detectará la
+tarjeta.
+
+c37a0537-eaa4-450e-a7bb-6472452a5cd2-0
+00:42:12.880 --> 00:42:19.373
+Y seleccionando este, pues el archivo.
+BBT asociado a a cada grabación.
+
+c37a0537-eaa4-450e-a7bb-6472452a5cd2-1
+00:42:19.373 --> 00:42:26.047
+Al darle a a este botón se importarán el
+contenido de la SD directamente.
+
+c37a0537-eaa4-450e-a7bb-6472452a5cd2-2
+00:42:26.047 --> 00:42:32.360
+Entonces ese icono que a TI te aparece en
+rojo con un icono de la SD,
+
+c37a0537-eaa4-450e-a7bb-6472452a5cd2-3
+00:42:32.360 --> 00:42:36.960
+pasaré a a color verde.
+Nada estoy haciéndolo por.
+
+a0db6512-2b4b-4564-99a5-f3a5f51b36b0-0
+00:42:41.040 --> 00:42:49.161
+Una carpeta BBT con fecha,
+la carpeta con la fecha con la hora y
+
+a0db6512-2b4b-4564-99a5-f3a5f51b36b0-1
+00:42:49.161 --> 00:42:53.160
+luego dentro en un fichero SD F.
+
+be2967f3-1318-4f50-85c3-16069282f487-0
+00:42:55.280 --> 00:42:59.807
+Así, si verlo me cuesta un poco seguirte.
+Pero perdón,
+
+be2967f3-1318-4f50-85c3-16069282f487-1
+00:42:59.807 --> 00:43:06.558
+una una cosa importante cuando se conecta
+la SD al al portátil, realmente no, no,
+
+be2967f3-1318-4f50-85c3-16069282f487-2
+00:43:06.558 --> 00:43:09.851
+no,
+no tienes que ir a a lo que son tus
+
+be2967f3-1318-4f50-85c3-16069282f487-3
+00:43:09.851 --> 00:43:14.791
+documentos o o la ruta en particular de
+tu de tu ordenador.
+
+be2967f3-1318-4f50-85c3-16069282f487-4
+00:43:14.791 --> 00:43:20.718
+Simplemente el ordenador detectará.
+Puedes comprobar que efectivamente,
+
+be2967f3-1318-4f50-85c3-16069282f487-5
+00:43:20.718 --> 00:43:23.600
+el ordenador detecta la la tarjeta.
+
+1e7d65c7-5460-4c69-9c0c-746a1156c1c6-0
+00:43:23.960 --> 00:43:29.471
+Pero los ficheros que aparecen en,
+o sea a los que puedes acceder desde
+
+1e7d65c7-5460-4c69-9c0c-746a1156c1c6-1
+00:43:29.471 --> 00:43:33.528
+desde tu, desde tu propio ordenador,
+no van a estar.
+
+1e7d65c7-5460-4c69-9c0c-746a1156c1c6-2
+00:43:33.528 --> 00:43:38.887
+Son unos ficheros binarios que no no son
+legibles como tal. Entonces,
+
+1e7d65c7-5460-4c69-9c0c-746a1156c1c6-3
+00:43:38.887 --> 00:43:43.709
+simplemente cuando lo detecte,
+te vienes aquí al software y al
+
+1e7d65c7-5460-4c69-9c0c-746a1156c1c6-4
+00:43:43.709 --> 00:43:47.920
+seleccionar este archivo BBTY le das a
+importar la SD.
+
+2475cfc4-9f61-494b-85ee-128b0d9b1b7e-0
+00:43:48.000 --> 00:43:53.356
+Eso debería ser suficiente para sí,
+lo he hecho y sí que me he dicho, vale,
+
+2475cfc4-9f61-494b-85ee-128b0d9b1b7e-1
+00:43:53.356 --> 00:43:56.740
+es el call fileds up in importants
+successbury,
+
+2475cfc4-9f61-494b-85ee-128b0d9b1b7e-2
+00:43:56.740 --> 00:44:02.308
+o sea parece que es genial Buenass SS
+fury, fenomenal, buenas noticias, súper,
+
+2475cfc4-9f61-494b-85ee-128b0d9b1b7e-3
+00:44:02.308 --> 00:44:06.608
+muy bien, vale, vale,
+pues pasamos al tercer y último botón.
+
+2475cfc4-9f61-494b-85ee-128b0d9b1b7e-4
+00:44:06.608 --> 00:44:11.965
+Esto va a ser lo que nos exporte los
+datos a en formato CSV que que hayamos
+
+2475cfc4-9f61-494b-85ee-128b0d9b1b7e-5
+00:44:11.965 --> 00:44:17.040
+seleccionado en la en la pestañita de St.
+Entonces yo voy a hacer clic.
+
+7d6d056f-1ca4-4c27-9271-414226b90020-0
+00:44:17.520 --> 00:44:23.325
+¿Y se me va a a exportar una nueva
+carpeta que vemos aquí,
+
+7d6d056f-1ca4-4c27-9271-414226b90020-1
+00:44:23.325 --> 00:44:31.000
+que se llama el nombre de de la sesión y
+de la grabación con el el CSV, vale?
+
+33f2cbc8-391f-4033-96b4-64441d32be1e-0
+00:44:31.680 --> 00:44:37.856
+Pues volver un segundito si si has si has
+explicado porque eso está sí vale,
+
+33f2cbc8-391f-4033-96b4-64441d32be1e-1
+00:44:37.856 --> 00:44:42.749
+pues no lo explico. Sí,
+aquí vemos 1/4 botón que pone EDF en
+
+33f2cbc8-391f-4033-96b4-64441d32be1e-2
+00:44:42.749 --> 00:44:49.167
+pequeñito este botón sirve pues también
+para exportar los datos en formato EDF,
+
+33f2cbc8-391f-4033-96b4-64441d32be1e-3
+00:44:49.167 --> 00:44:54.621
+pero para eso no está disponible,
+pues para equipos que graban EEG,
+
+33f2cbc8-391f-4033-96b4-64441d32be1e-4
+00:44:54.621 --> 00:45:01.360
+entonces pues para equipos de que graban
+bios señal como este otro que que tenemos.
+
+a489869e-8e3e-48af-970f-90fc728dffe0-0
+00:45:01.680 --> 00:45:04.947
+Se llama versatil Bio,
+pues no está disponible,
+
+a489869e-8e3e-48af-970f-90fc728dffe0-1
+00:45:04.947 --> 00:45:09.847
+simplemente por eso lo veis en en gris
+que no está disponible. Pero no,
+
+a489869e-8e3e-48af-970f-90fc728dffe0-2
+00:45:09.847 --> 00:45:14.680
+no es nada, no es ningún error,
+simplemente pues para aclararlo. Vale,
+
+a489869e-8e3e-48af-970f-90fc728dffe0-3
+00:45:14.680 --> 00:45:18.899
+pues si os parece bien,
+vamos ahora a a explicar ya la última
+
+a489869e-8e3e-48af-970f-90fc728dffe0-4
+00:45:18.899 --> 00:45:22.439
+parte que es la estructura de los datos
+exportados,
+
+a489869e-8e3e-48af-970f-90fc728dffe0-5
+00:45:22.439 --> 00:45:27.680
+y entonces aquí sí que nos vamos a a
+venir a nuestros a nuestros documentos.
+
+e7332ddb-32f2-45cf-88ec-1a9f6b79af66-0
+00:45:28.400 --> 00:45:35.415
+Y vamos a buscar la ruta donde hayamos
+guardado nuestra base de datos.
+
+e7332ddb-32f2-45cf-88ec-1a9f6b79af66-1
+00:45:35.415 --> 00:45:42.331
+En mi caso es data de Mu uva,
+el participante cero la sesión 1 y aquí
+
+e7332ddb-32f2-45cf-88ec-1a9f6b79af66-2
+00:45:42.331 --> 00:45:48.556
+tenemos la carpeta con la los datos
+exportados en formato CSV.
+
+e7332ddb-32f2-45cf-88ec-1a9f6b79af66-3
+00:45:48.556 --> 00:45:56.559
+Vamos a empezar por este archivo el ring
+signall que es donde vamos a ver a ver.
+
+e6d06663-e9a0-4551-87db-d6d2ee953786-0
+00:46:00.120 --> 00:46:04.820
+¿No vale eso, perdona?
+Puedes volver un momentín al al
+
+e6d06663-e9a0-4551-87db-d6d2ee953786-1
+00:46:04.820 --> 00:46:11.143
+explorador de ficheros porque aquí me
+aparecen, claro, como teníamos dos,
+
+e6d06663-e9a0-4551-87db-d6d2ee953786-2
+00:46:11.143 --> 00:46:16.869
+yo tengo el ring quality,
+o sea ring el 1 quality, el otro signal,
+
+e6d06663-e9a0-4551-87db-d6d2ee953786-3
+00:46:16.869 --> 00:46:20.885
+el INFO, Jason ese Ah,
+bueno y el user Market,
+
+e6d06663-e9a0-4551-87db-d6d2ee953786-4
+00:46:20.885 --> 00:46:26.440
+que como nosotros no teníamos markers
+definidos. ¿No vale, vale?
+
+417ca637-dbba-49b0-8f8b-0c40df11166f-0
+00:46:27.160 --> 00:46:33.089
+Vale, sí, efectivamente,
+si si no habéis introducido marcadores,
+
+417ca637-dbba-49b0-8f8b-0c40df11166f-1
+00:46:33.089 --> 00:46:40.752
+pues este fichero no, no se genera. Vale,
+pues volvemos a a al archivo CSV de de la
+
+417ca637-dbba-49b0-8f8b-0c40df11166f-2
+00:46:40.752 --> 00:46:45.039
+señal.
+Voy a hacer grande todas las columnas y
+
+417ca637-dbba-49b0-8f8b-0c40df11166f-3
+00:46:45.039 --> 00:46:52.520
+aquí pues vamos a ver las los valores de
+las distintas señales que hemos grabado.
+
+26c70509-6408-45a1-9cdf-904851c7e01c-0
+00:46:53.120 --> 00:46:59.598
+La primera columna hace referencia a la
+señal gcr y ésta en unidades de micro
+
+26c70509-6408-45a1-9cdf-904851c7e01c-1
+00:46:59.598 --> 00:47:03.667
+Siemens.
+La segunda columna hace referencia a la
+
+26c70509-6408-45a1-9cdf-904851c7e01c-2
+00:47:03.667 --> 00:47:07.571
+señal BBP y está en unidades de micro
+voltios,
+
+26c70509-6408-45a1-9cdf-904851c7e01c-3
+00:47:07.571 --> 00:47:13.219
+y luego las 3 siguientes columnas hacen
+referencia a los 3 ejes XYZ
+
+26c70509-6408-45a1-9cdf-904851c7e01c-4
+00:47:13.219 --> 00:47:15.959
+respectivamente del Acelerómetro.
+
+7f5096b6-3f12-41aa-b023-d4f6ddb0cfb0-0
+00:47:18.160 --> 00:47:23.152
+Estos valores están en unidades de
+gravedad y, por ejemplo,
+
+7f5096b6-3f12-41aa-b023-d4f6ddb0cfb0-1
+00:47:23.152 --> 00:47:28.644
+pues podemos interpretarlas de forma,
+por ejemplo, en el Canal 5,
+
+7f5096b6-3f12-41aa-b023-d4f6ddb0cfb0-2
+00:47:28.644 --> 00:47:32.804
+que es el eje Z,
+pues cuanto más cercano esté a 1
+
+7f5096b6-3f12-41aa-b023-d4f6ddb0cfb0-3
+00:47:32.804 --> 00:47:38.296
+significa que el dispositivo estaba,
+pues en posición horizontal,
+
+7f5096b6-3f12-41aa-b023-d4f6ddb0cfb0-4
+00:47:38.296 --> 00:47:42.623
+plano sobre sobre una mesa.
+Luego el cycles number,
+
+7f5096b6-3f12-41aa-b023-d4f6ddb0cfb0-5
+00:47:42.623 --> 00:47:45.120
+pues nada es un indicativo de.
+
+7d07a79d-fc91-4abc-b7e5-4297e55b5fe1-0
+00:47:46.360 --> 00:47:51.051
+No es una idea de de la grabación,
+es simplemente un indicativo,
+
+7d07a79d-fc91-4abc-b7e5-4297e55b5fe1-1
+00:47:51.051 --> 00:47:56.608
+pues para que podáis observar si ha
+habido alguna pérdida de alguna muestra,
+
+7d07a79d-fc91-4abc-b7e5-4297e55b5fe1-2
+00:47:56.608 --> 00:48:02.020
+que insisto que no es lo habitual,
+pero si a lo mejor hay algún número que
+
+7d07a79d-fc91-4abc-b7e5-4297e55b5fe1-3
+00:48:02.020 --> 00:48:06.206
+no es consecutivo,
+pues podéis ver si se si se ha perdido
+
+7d07a79d-fc91-4abc-b7e5-4297e55b5fe1-4
+00:48:06.206 --> 00:48:12.124
+alguna muestra el Time Stamp Reception es
+el momento en el tiempo en el que se ha
+
+7d07a79d-fc91-4abc-b7e5-4297e55b5fe1-5
+00:48:12.124 --> 00:48:13.640
+recibido esa muestra.
+
+70711943-53e6-45f8-9a80-cca97a943f23-0
+00:48:14.120 --> 00:48:18.850
+De la grabación en el ordenador y el time
+time a secas.
+
+70711943-53e6-45f8-9a80-cca97a943f23-1
+00:48:18.850 --> 00:48:25.777
+Es el momento en el que se ha grabado en
+el ordenador una particularidad y perdón
+
+70711943-53e6-45f8-9a80-cca97a943f23-2
+00:48:25.777 --> 00:48:30.170
+y todos YY estos.
+Estos valores están expresados en
+
+70711943-53e6-45f8-9a80-cca97a943f23-3
+00:48:30.170 --> 00:48:34.731
+Microsegundos.
+Una particularidad que tiene que tiene
+
+70711943-53e6-45f8-9a80-cca97a943f23-4
+00:48:34.731 --> 00:48:39.040
+este dispositivo es que la transferencia
+de datos.
+
+ceda6733-c711-45e8-a4fb-41b8ef714298-0
+00:48:39.480 --> 00:48:44.423
+Se hace de una forma particular,
+por eso veis que los los el sequen s
+
+ceda6733-c711-45e8-a4fb-41b8ef714298-1
+00:48:44.423 --> 00:48:47.884
+number y el Timestamp reception van de 2
+en dos.
+
+ceda6733-c711-45e8-a4fb-41b8ef714298-2
+00:48:47.884 --> 00:48:53.605
+Entonces voy a poner esto si lo voy a
+poner como un número para que se vea bien,
+
+ceda6733-c711-45e8-a4fb-41b8ef714298-3
+00:48:53.605 --> 00:48:58.902
+eso es y esto lo voy a hacer igual para
+que podamos ver que efectivamente,
+
+ceda6733-c711-45e8-a4fb-41b8ef714298-4
+00:48:58.902 --> 00:49:02.645
+si os dais cuenta,
+el sequen s number y el timestamp
+
+ceda6733-c711-45e8-a4fb-41b8ef714298-5
+00:49:02.645 --> 00:49:05.399
+reception van en bloques de 2 muestras.
+
+8fca30ef-36fd-464a-b02d-d333c0c76022-0
+00:49:05.800 --> 00:49:13.493
+¿Esto es, por qué ocurre las grabaciones?
+Los datos de de las señales del ring se
+
+8fca30ef-36fd-464a-b02d-d333c0c76022-1
+00:49:13.493 --> 00:49:20.811
+graban a 32 Hz y pero los datos se envían
+en bloques de 2 muestras a la vez a
+
+8fca30ef-36fd-464a-b02d-d333c0c76022-2
+00:49:20.811 --> 00:49:26.346
+Dieciseis Hercios,
+y esto es meramente por una cuestión de
+
+8fca30ef-36fd-464a-b02d-d333c0c76022-3
+00:49:26.346 --> 00:49:32.632
+eficiencia de Bluetooth,
+pero es equivalente enviar dos muestras a
+
+8fca30ef-36fd-464a-b02d-d333c0c76022-4
+00:49:32.632 --> 00:49:34.040
+la vez a 16 Hz.
+
+9a571952-7132-4898-a00b-4acbfb39754f-0
+00:49:34.480 --> 00:49:37.710
+Que una muestra a 32. Luego,
+efectivamente,
+
+9a571952-7132-4898-a00b-4acbfb39754f-1
+00:49:37.710 --> 00:49:42.335
+sí que podemos ver que la grabación se ha
+hecho de una en una,
+
+9a571952-7132-4898-a00b-4acbfb39754f-2
+00:49:42.335 --> 00:49:47.989
+porque los datos se graban a 32 Hz,
+que es que es la frecuencia de la señal,
+
+9a571952-7132-4898-a00b-4acbfb39754f-3
+00:49:47.989 --> 00:49:53.275
+pero pues como hemos explicado,
+es simplemente por una eficiencia de de
+
+9a571952-7132-4898-a00b-4acbfb39754f-4
+00:49:53.275 --> 00:49:56.873
+Bluetooth.
+Entonces pues por esta por esta parte
+
+9a571952-7132-4898-a00b-4acbfb39754f-5
+00:49:56.873 --> 00:50:02.599
+Estas son las explicaciones de la señal
+del del ring. Alguna duda hasta aquí.
+
+90a869f4-3a82-4a58-9d6d-117ecf31916f-0
+00:50:03.920 --> 00:50:08.555
+Vale el no, a mí ni duda,
+sí es que me acuerdo en en cómo lo
+
+90a869f4-3a82-4a58-9d6d-117ecf31916f-1
+00:50:08.555 --> 00:50:13.038
+teníamos configurado.
+Esto es la el formato que hablábamos
+
+90a869f4-3a82-4a58-9d6d-117ecf31916f-2
+00:50:13.038 --> 00:50:17.598
+antes. SV Lite, Sí,
+este es el lite efectivo estas dos esta
+
+90a869f4-3a82-4a58-9d6d-117ecf31916f-3
+00:50:17.598 --> 00:50:21.625
+columna sí, no lo puedo,
+esta sí me puedes corregir.
+
+90a869f4-3a82-4a58-9d6d-117ecf31916f-4
+00:50:21.625 --> 00:50:25.425
+Esta columna es la que en el full no,
+no aparece,
+
+90a869f4-3a82-4a58-9d6d-117ecf31916f-5
+00:50:25.425 --> 00:50:28.844
+no la de la de teams de reception. Ah,
+vale,
+
+90a869f4-3a82-4a58-9d6d-117ecf31916f-6
+00:50:28.844 --> 00:50:32.720
+pues ninguna de estas dos columnas están
+en en la.
+
+c85b5b41-599e-4683-b546-1caf862b92f1-0
+00:50:33.880 --> 00:50:37.364
+Eso sería lo mismo,
+pero sin esas dos columnas, más o menos.
+
+c85b5b41-599e-4683-b546-1caf862b92f1-1
+00:50:37.364 --> 00:50:39.935
+Sí, lo único,
+lo que una cosilla importante,
+
+c85b5b41-599e-4683-b546-1caf862b92f1-2
+00:50:39.935 --> 00:50:44.506
+si vais a exportar en los dos formatos,
+antes cambiad el nombre de la carpeta o
+
+c85b5b41-599e-4683-b546-1caf862b92f1-3
+00:50:44.506 --> 00:50:47.648
+del fichero,
+porque si no se va a sobreescribir, vale,
+
+c85b5b41-599e-4683-b546-1caf862b92f1-4
+00:50:47.648 --> 00:50:50.676
+entonces nada.
+Simplemente eso que que lo tengáis en
+
+c85b5b41-599e-4683-b546-1caf862b92f1-5
+00:50:50.676 --> 00:50:54.561
+cuenta. Sí, sí, pero vamos,
+que que si el formato de datos al final
+
+c85b5b41-599e-4683-b546-1caf862b92f1-6
+00:50:54.561 --> 00:50:58.959
+es lo mismo, pero con menos datos,
+tampoco tiene mucho sentido usar el otro.
+
+da32aff5-10f8-4c2e-b562-c47cd160faaa-0
+00:50:59.720 --> 00:51:04.201
+No es que en el otro lo que vais a tener
+es cuando estéis grabando con varios
+
+da32aff5-10f8-4c2e-b562-c47cd160faaa-1
+00:51:04.201 --> 00:51:07.763
+equipos a la vez vais a tener rellenando
+lo que os comentaba,
+
+da32aff5-10f8-4c2e-b562-c47cd160faaa-2
+00:51:07.763 --> 00:51:12.129
+pues aquí arriba veréis que tenéis n a n
+n a n n a n. Eso quiere decir que,
+
+da32aff5-10f8-4c2e-b562-c47cd160faaa-3
+00:51:12.129 --> 00:51:15.117
+por ejemplo,
+otro equipo ha empezado a grabar antes
+
+da32aff5-10f8-4c2e-b562-c47cd160faaa-4
+00:51:15.117 --> 00:51:19.081
+que este y para que estén digamos
+sincronizados en el mismo momento,
+
+da32aff5-10f8-4c2e-b562-c47cd160faaa-5
+00:51:19.081 --> 00:51:23.390
+pues lo rellenáis con eso para que así
+los tengáis todos. Datos alineados.
+
+da32aff5-10f8-4c2e-b562-c47cd160faaa-6
+00:51:23.390 --> 00:51:24.080
+No sé si me.
+
+e2f5fca0-34f7-497e-82b8-4f67c8433c88-0
+00:51:24.560 --> 00:51:28.462
+Si me explico,
+o sea se al final tendréis a través del
+
+e2f5fca0-34f7-497e-82b8-4f67c8433c88-1
+00:51:28.462 --> 00:51:33.783
+Jason que es el fichero de metadatos,
+el test inicial de cuándo pues se ha
+
+e2f5fca0-34f7-497e-82b8-4f67c8433c88-2
+00:51:33.783 --> 00:51:39.601
+empezado a a grabar y lo YY este estos n
+a n los podéis utilizar para sincronizar
+
+e2f5fca0-34f7-497e-82b8-4f67c8433c88-3
+00:51:39.601 --> 00:51:44.141
+de manera más sencilla.
+¿Aquí tendréis que pues trabajar más el
+
+e2f5fca0-34f7-497e-82b8-4f67c8433c88-4
+00:51:44.141 --> 00:51:47.476
+tema de la sincronización entre los 3
+equipos,
+
+e2f5fca0-34f7-497e-82b8-4f67c8433c88-5
+00:51:47.476 --> 00:51:51.307
+porque cada 1 pues vais a tener
+diferentes text taps,
+
+e2f5fca0-34f7-497e-82b8-4f67c8433c88-6
+00:51:51.307 --> 00:51:53.720
+entonces simplemente es eso, vale?
+
+1d952c4b-dd95-4057-907a-0e12bee516af-0
+00:51:54.680 --> 00:51:59.592
+O sea, porque no podemos,
+porque se exportan todos en en solo un un
+
+1d952c4b-dd95-4057-907a-0e12bee516af-1
+00:51:59.592 --> 00:52:04.215
+fichero. No, no, no tienen,
+cada cada 1 tiene para cada equipo.
+
+1d952c4b-dd95-4057-907a-0e12bee516af-2
+00:52:04.215 --> 00:52:08.694
+¿Tendrás un fichero, Sabes? Entonces,
+si usamos este formato,
+
+1d952c4b-dd95-4057-907a-0e12bee516af-3
+00:52:08.694 --> 00:52:14.257
+la idea sería juntar entre comillas los
+ficheros alineando los timestamps de
+
+1d952c4b-dd95-4057-907a-0e12bee516af-4
+00:52:14.257 --> 00:52:19.025
+emisión. ¿Entiendes eso?
+Tendríais que hacerlo en post procesador
+
+1d952c4b-dd95-4057-907a-0e12bee516af-5
+00:52:19.025 --> 00:52:23.359
+de señal, pues ya sea mediante Python,
+matlab o o como sea.
+
+4b3283ad-3b72-4dc6-95b5-9986e4d0fbae-0
+00:52:25.160 --> 00:52:28.340
+Vale,
+pero te quiero decir que la la el número
+
+4b3283ad-3b72-4dc6-95b5-9986e4d0fbae-1
+00:52:28.340 --> 00:52:34.025
+que aparece en en la columna de timestamp
+va a estar alineado entre los 3 entre los
+
+4b3283ad-3b72-4dc6-95b5-9986e4d0fbae-2
+00:52:34.025 --> 00:52:37.747
+3 dispositivos.
+Lo tenéis que alinear vosotros, claro,
+
+4b3283ad-3b72-4dc6-95b5-9986e4d0fbae-3
+00:52:37.747 --> 00:52:42.822
+porque cada 1 va a tener un un testamk
+diferente de grabación cada equipo,
+
+4b3283ad-3b72-4dc6-95b5-9986e4d0fbae-4
+00:52:42.822 --> 00:52:47.560
+pues por temas de pues como llegan los
+datos por Bluetooth, etcétera.
+
+161d882d-9054-42ca-a602-1d9c36be78a5-0
+00:52:48.080 --> 00:52:52.423
+Va a empezar a grabar a justamente un
+momento diferente, la distancia.
+
+161d882d-9054-42ca-a602-1d9c36be78a5-1
+00:52:52.423 --> 00:52:56.216
+Una cosa es que 111 tenga más filas en
+esta tabla o menos no,
+
+161d882d-9054-42ca-a602-1d9c36be78a5-2
+00:52:56.216 --> 00:53:00.560
+porque cada 1 cuando exacto exactamente
+exactamente, pero los números.
+
+161d882d-9054-42ca-a602-1d9c36be78a5-3
+00:53:00.560 --> 00:53:04.414
+A lo que me refiero es que los números
+que hay en esa columna,
+
+161d882d-9054-42ca-a602-1d9c36be78a5-4
+00:53:04.414 --> 00:53:09.185
+el número X de este fichero y el número X
+del otro fichero sí que es el mismo
+
+161d882d-9054-42ca-a602-1d9c36be78a5-5
+00:53:09.185 --> 00:53:10.959
+momento. No, no, creo que no.
+
+5e654f4b-52a0-4404-893a-6b388722f603-0
+00:53:13.560 --> 00:53:19.833
+¿Podemos, es que,
+cuál es la frecuencia de recibir los
+
+5e654f4b-52a0-4404-893a-6b388722f603-1
+00:53:19.833 --> 00:53:25.194
+datos?
+Ahí el timestamp es cada medio segundo.
+
+5e654f4b-52a0-4404-893a-6b388722f603-2
+00:53:25.194 --> 00:53:31.810
+¿Cómo? ¿Perdón,
+cuál es la frecuencia 32 Hz? Vale, bueno,
+
+5e654f4b-52a0-4404-893a-6b388722f603-3
+00:53:31.810 --> 00:53:40.479
+entonces a la hora de filtrar los datos
+podemos nosotros no sé sincronizar.
+
+8e336dac-d9b1-4cd8-9915-4426cc320c9e-0
+00:53:41.160 --> 00:53:45.421
+O sea, la sincronización es manual.
+Si utilizáis el formato lite,
+
+8e336dac-d9b1-4cd8-9915-4426cc320c9e-1
+00:53:45.421 --> 00:53:49.488
+la sincronización es manual.
+El otro caso están sincronizados,
+
+8e336dac-d9b1-4cd8-9915-4426cc320c9e-2
+00:53:49.488 --> 00:53:54.137
+pero no tenéis toda esta información de
+cuándo he grabado cada muestra.
+
+8e336dac-d9b1-4cd8-9915-4426cc320c9e-3
+00:53:54.137 --> 00:53:57.300
+Concretamente esa es la principal,
+la principal,
+
+8e336dac-d9b1-4cd8-9915-4426cc320c9e-4
+00:53:57.300 --> 00:54:02.659
+porque a ver este timestamp entiendo que
+es la hora, no la de de ahora como ahora.
+
+8e336dac-d9b1-4cd8-9915-4426cc320c9e-5
+00:54:02.659 --> 00:54:05.758
+1257 no,
+este timestamp viene dado por el reloj
+
+8e336dac-d9b1-4cd8-9915-4426cc320c9e-6
+00:54:05.758 --> 00:54:07.759
+interno que tenga el ordenador.
+
+1a1583e1-9c80-473c-9d9e-f6a2d57df7c1-0
+00:54:08.520 --> 00:54:14.556
+Básicamente Ah del ordenador vale exacto
+o K, claro, pero entonces,
+
+1a1583e1-9c80-473c-9d9e-f6a2d57df7c1-1
+00:54:14.556 --> 00:54:19.793
+si si los 3 dispositivos están basados al
+mismo ordenador,
+
+1a1583e1-9c80-473c-9d9e-f6a2d57df7c1-2
+00:54:19.793 --> 00:54:24.231
+el los timestamps de los 3 ficheros
+deberían ser,
+
+1a1583e1-9c80-473c-9d9e-f6a2d57df7c1-3
+00:54:24.231 --> 00:54:30.800
+aunque empiecen unos antes y otros
+después, los los números deberían ser.
+
+c86748d8-9f22-4f6a-b501-132b2f89dae4-0
+00:54:31.400 --> 00:54:35.069
+Referidos al mismo momento temporal.
+Si no lo estoy entendiendo mal,
+
+c86748d8-9f22-4f6a-b501-132b2f89dae4-1
+00:54:35.069 --> 00:54:38.048
+hombre claro,
+se refieren al mismo momento temporal del
+
+c86748d8-9f22-4f6a-b501-132b2f89dae4-2
+00:54:38.048 --> 00:54:42.569
+del reloj interno de tu ordenador, eso sí,
+pero lo que lo que os comentaba es que lo
+
+c86748d8-9f22-4f6a-b501-132b2f89dae4-3
+00:54:42.569 --> 00:54:45.441
+que o sea vuestro trabajo,
+si utilizáis este formato,
+
+c86748d8-9f22-4f6a-b501-132b2f89dae4-4
+00:54:45.441 --> 00:54:49.909
+va a ser alinearlos manualmente en el en
+el en el tiempo para que veáis sí, sí, sí.
+
+c86748d8-9f22-4f6a-b501-132b2f89dae4-5
+00:54:49.909 --> 00:54:53.951
+A lo que me refiero es que el el alineado
+es simplemente encontrar el mismo
+
+c86748d8-9f22-4f6a-b501-132b2f89dae4-6
+00:54:53.951 --> 00:54:55.759
+numerito en nuestro exacto exacto.
+
+1928df00-82c6-44be-84ac-284a1cb049af-0
+00:54:56.160 --> 00:55:01.072
+Que no hay que hacer tampoco. O sea,
+la referencia que tenéis es la misma,
+
+1928df00-82c6-44be-84ac-284a1cb049af-1
+00:55:01.072 --> 00:55:06.311
+es el es el reloj interno del ordenador,
+pero luego el hacerlos coincidir los 3
+
+1928df00-82c6-44be-84ac-284a1cb049af-2
+00:55:06.311 --> 00:55:11.027
+equipos, digamos como tú bien dices,
+sería manual. Eso es de 2 maneras.
+
+1928df00-82c6-44be-84ac-284a1cb049af-3
+00:55:11.027 --> 00:55:15.546
+Cualquier duda al respecto nos podéis
+escribir en el que es fácil de
+
+1928df00-82c6-44be-84ac-284a1cb049af-4
+00:55:15.546 --> 00:55:20.720
+automatizar es simplemente con un código
+pequeñito que busque este número y el
+
+1928df00-82c6-44be-84ac-284a1cb049af-5
+00:55:20.720 --> 00:55:25.240
+otro número y los alineéis y ya está
+exactamente exactamente así es.
+
+25f1172d-c6a0-4e0b-b724-743043a73302-0
+00:55:26.720 --> 00:55:34.463
+Vale, vale, pues si os parece bien,
+vamos al siguiente archivo de los datos
+
+25f1172d-c6a0-4e0b-b724-743043a73302-1
+00:55:34.463 --> 00:55:42.920
+exportados que va a ser el ring quality.
+Vale, y aquí tenemos, vamos a poner esto.
+
+c1d2a553-0d0e-42b4-9001-b6ba6f475eff-0
+00:55:45.080 --> 00:55:48.792
+Vale,
+y aquí vamos a tener pues valores de la
+
+c1d2a553-0d0e-42b4-9001-b6ba6f475eff-1
+00:55:48.792 --> 00:55:55.492
+calidad de la señal en función a en base
+a este time Stamp que son los momentos en
+
+c1d2a553-0d0e-42b4-9001-b6ba6f475eff-2
+00:55:55.492 --> 00:56:01.546
+el tiempo que se han detectado por
+software de la calidad de las distintas
+
+c1d2a553-0d0e-42b4-9001-b6ba6f475eff-3
+00:56:01.546 --> 00:56:05.178
+señales.
+El valor 1 corresponde con 1 de los
+
+c1d2a553-0d0e-42b4-9001-b6ba6f475eff-4
+00:56:05.178 --> 00:56:07.600
+sensores de GSR, el valor dos.
+
+55253131-8377-479e-a860-c7dd5b34c2fe-0
+00:56:08.120 --> 00:56:14.748
+A con el otro sensor de GSRY, el valor 3,
+el sensor BBP el dedito,
+
+55253131-8377-479e-a860-c7dd5b34c2fe-1
+00:56:14.748 --> 00:56:22.464
+el del el de la frecuencia cardíaca.
+Esto estas columnas pueden tomar valores
+
+55253131-8377-479e-a860-c7dd5b34c2fe-2
+00:56:22.464 --> 00:56:27.806
+del 1 al cuatro.
+El 1 significa haría referencia a la
+
+55253131-8377-479e-a860-c7dd5b34c2fe-3
+00:56:27.806 --> 00:56:28.400
+mejor.
+
+f27bd51d-71b8-4f38-8bd8-9f80dbe03d9d-0
+00:56:28.880 --> 00:56:36.088
+Es calidad de señal que sería el el color
+verde, el dos sería el color amarillo,
+
+f27bd51d-71b8-4f38-8bd8-9f80dbe03d9d-1
+00:56:36.088 --> 00:56:43.029
+el 3 El rojo y el cuatro el el gris.
+La señal saturada porque el el sensor no
+
+f27bd51d-71b8-4f38-8bd8-9f80dbe03d9d-2
+00:56:43.029 --> 00:56:49.703
+estaba haciendo buen contacto con con la
+piel y esto es simplemente lo que
+
+f27bd51d-71b8-4f38-8bd8-9f80dbe03d9d-3
+00:56:49.703 --> 00:56:54.687
+representa este este fichero,
+ahora el de user markers,
+
+f27bd51d-71b8-4f38-8bd8-9f80dbe03d9d-4
+00:56:54.687 --> 00:56:56.200
+pues vamos a ver.
+
+114aa1f6-1a0c-4002-96ff-3b1902447be2-0
+00:56:58.040 --> 00:57:04.471
+Voy a volver a poner estos números.
+Vamos a ver pues de nuevo los momentos en
+
+114aa1f6-1a0c-4002-96ff-3b1902447be2-1
+00:57:04.471 --> 00:57:11.150
+el tiempo en los que los los marcadores
+se han seleccionado por software y estas
+
+114aa1f6-1a0c-4002-96ff-3b1902447be2-2
+00:57:11.150 --> 00:57:18.158
+distintas columnas representan la primera,
+el marcador que se ha seleccionado y aquí
+
+114aa1f6-1a0c-4002-96ff-3b1902447be2-3
+00:57:18.158 --> 00:57:24.920
+vemos números del cero a en mi caso al 3,
+que porque yo había configurado cuatro.
+
+23252d1b-b627-40ad-994b-ec4c1cdc0384-0
+00:57:26.480 --> 00:57:30.798
+Cuatro marcadores,
+aunque solo he usado 3 y estos valores
+
+23252d1b-b627-40ad-994b-ec4c1cdc0384-1
+00:57:30.798 --> 00:57:36.308
+luego se pueden se pueden comprobar la
+relación que que tiene con con los
+
+23252d1b-b627-40ad-994b-ec4c1cdc0384-2
+00:57:36.308 --> 00:57:41.521
+marcadores que nosotros habíamos
+introducido a mano la etiqueta en el
+
+23252d1b-b627-40ad-994b-ec4c1cdc0384-3
+00:57:41.521 --> 00:57:47.254
+archivo Jason con todos los metadatos.
+Lo que significa cada una de de estos
+
+23252d1b-b627-40ad-994b-ec4c1cdc0384-4
+00:57:47.254 --> 00:57:50.680
+números lo podéis comprobar en en este
+Jason.
+
+3f26b42d-9d7e-4c60-9f15-dc92951628c1-0
+00:57:52.480 --> 00:57:57.589
+Luego esta columna de valor dos es un
+contador de las veces que se ha usado
+
+3f26b42d-9d7e-4c60-9f15-dc92951628c1-1
+00:57:57.589 --> 00:58:02.900
+cada cada marcador individualmente,
+pues el marcador cero se ha usado una vez,
+
+3f26b42d-9d7e-4c60-9f15-dc92951628c1-2
+00:58:02.900 --> 00:58:06.799
+o sea por primera vez.
+El marcador 1 se ha usado aquí por
+
+3f26b42d-9d7e-4c60-9f15-dc92951628c1-3
+00:58:06.799 --> 00:58:11.640
+primera vez y el marcador dos se ha usado
+aquí también por primera vez.
+
+de32e3fa-b1ab-47bb-aa93-0c703897506a-0
+00:58:13.960 --> 00:58:17.617
+Y por ejemplo,
+si hubiésemos usado aquí otra vez el
+
+de32e3fa-b1ab-47bb-aa93-0c703897506a-1
+00:58:17.617 --> 00:58:23.384
+marcador dos, pues aquí aparecería un dos,
+porque lo hemos usado por segunda vez,
+
+de32e3fa-b1ab-47bb-aa93-0c703897506a-2
+00:58:23.384 --> 00:58:28.378
+simplemente un contador de cada marcador
+y luego esta tercera columna.
+
+de32e3fa-b1ab-47bb-aa93-0c703897506a-3
+00:58:28.378 --> 00:58:33.723
+El valor 3 es un contador general de
+cualquier marcador que se llama que se
+
+de32e3fa-b1ab-47bb-aa93-0c703897506a-4
+00:58:33.723 --> 00:58:38.928
+haya usado en. ¿En nuestro caso,
+pues hemos marcado 3 en total y ya está,
+
+de32e3fa-b1ab-47bb-aa93-0c703897506a-5
+00:58:38.928 --> 00:58:39.280
+vale?
+
+1ffb761d-9364-4e69-b7fc-1e91c63e8ae9-0
+00:58:41.800 --> 00:58:46.994
+Pues dicho todo esto,
+vamos a pasar al al archivo Jason con con
+
+1ffb761d-9364-4e69-b7fc-1e91c63e8ae9-1
+00:58:46.994 --> 00:58:53.161
+toda la información de los metadatos.
+Y aquí pues efectivamente podemos ver
+
+1ffb761d-9364-4e69-b7fc-1e91c63e8ae9-2
+00:58:53.161 --> 00:58:58.518
+este mapeo, por así decirlo,
+de los números que hemos visto en el
+
+1ffb761d-9364-4e69-b7fc-1e91c63e8ae9-3
+00:58:58.518 --> 00:59:01.440
+archivo CC Csv de de los marcadores.
+
+89c1e8b4-ee8f-4308-90db-3c6b39fd3c35-0
+00:59:02.000 --> 00:59:05.873
+Con la etiqueta que habíamos implementado
+en el software,
+
+89c1e8b4-ee8f-4308-90db-3c6b39fd3c35-1
+00:59:05.873 --> 00:59:09.278
+pues en nuestro caso el cero significaba
+blinking,
+
+89c1e8b4-ee8f-4308-90db-3c6b39fd3c35-2
+00:59:09.278 --> 00:59:13.152
+el 1 significaba yo cleansing el dos
+significaba el Clos,
+
+89c1e8b4-ee8f-4308-90db-3c6b39fd3c35-3
+00:59:13.152 --> 00:59:17.626
+que son los 3 marcadores que hemos
+introducido. Pues por supuesto,
+
+89c1e8b4-ee8f-4308-90db-3c6b39fd3c35-4
+00:59:17.626 --> 00:59:22.501
+aquí vosotros configuraréis lo que
+necesitéis y aquí pues podéis ver esa
+
+89c1e8b4-ee8f-4308-90db-3c6b39fd3c35-5
+00:59:22.501 --> 00:59:25.640
+relación para saber a qué hace referencia
+que.
+
+6754d4c1-01a2-4e12-ad1e-cb60f880b8ec-0
+00:59:27.760 --> 00:59:34.613
+¿Qué más información podéis encontrar en
+en este en este archivo? Pues por ejemplo,
+
+6754d4c1-01a2-4e12-ad1e-cb60f880b8ec-1
+00:59:34.613 --> 00:59:39.917
+en el número de de canales que tenemos de
+para los user markers,
+
+6754d4c1-01a2-4e12-ad1e-cb60f880b8ec-2
+00:59:39.917 --> 00:59:46.526
+que son 3 los 3 que acabamos de explicar,
+aquí tenemos también información sobre
+
+6754d4c1-01a2-4e12-ad1e-cb60f880b8ec-3
+00:59:46.526 --> 00:59:51.340
+sobre el archivo de calidad de de de las
+señales del ring,
+
+6754d4c1-01a2-4e12-ad1e-cb60f880b8ec-4
+00:59:51.340 --> 00:59:54.360
+que también vimos que eran 3 canales.
+
+9fa4212e-550a-4521-9c3b-e84ea95adca7-0
+00:59:55.360 --> 00:59:59.884
+Y aquí vemos,
+pues información de todas las señales que
+
+9fa4212e-550a-4521-9c3b-e84ea95adca7-1
+00:59:59.884 --> 01:00:04.490
+hemos grabado la señal ring que que
+tenemos información,
+
+9fa4212e-550a-4521-9c3b-e84ea95adca7-2
+01:00:04.490 --> 01:00:10.388
+pues aquí podéis ver este time tamp
+inicial del que del que hablábamos y
+
+9fa4212e-550a-4521-9c3b-e84ea95adca7-3
+01:00:10.388 --> 01:00:15.639
+también en formato UTC por si queréis
+trabajar con este formato.
+
+5d00d192-4672-47d2-9b5a-9dec6fe48442-0
+01:00:16.160 --> 01:00:20.006
+Vemos que teníamos 5 canales en en el
+archivo CSVY,
+
+5d00d192-4672-47d2-9b5a-9dec6fe48442-1
+01:00:20.006 --> 01:00:25.998
+aquí vemos por ejemplo que los elementos,
+el número de elementos va de 2 en dos,
+
+5d00d192-4672-47d2-9b5a-9dec6fe48442-2
+01:00:25.998 --> 01:00:31.990
+por lo que explicábamos de cómo se hacía
+la transferencia de datos en en bloques
+
+5d00d192-4672-47d2-9b5a-9dec6fe48442-3
+01:00:31.990 --> 01:00:37.316
+de 2 elementos de 2 muestras,
+vemos que el Sampling rate es de es de 32
+
+5d00d192-4672-47d2-9b5a-9dec6fe48442-4
+01:00:37.316 --> 01:00:40.644
+Hz. También tenemos esta señal,
+la la señal,
+
+5d00d192-4672-47d2-9b5a-9dec6fe48442-5
+01:00:40.644 --> 01:00:43.159
+las 3 señales que hemos grabado y.
+
+1312053c-e6d5-41df-8702-14f6837ec2a0-0
+01:00:44.040 --> 01:00:49.017
+Si si ha aparecido algún error durante la
+grabación,
+
+1312053c-e6d5-41df-8702-14f6837ec2a0-1
+01:00:49.017 --> 01:00:56.248
+pues aquí podéis ver el mensaje o o el
+estado de de los errores y pues nada,
+
+1312053c-e6d5-41df-8702-14f6837ec2a0-2
+01:00:56.248 --> 01:01:03.104
+esto simplemente son información de de la
+grabación en en general. Vale,
+
+1312053c-e6d5-41df-8702-14f6837ec2a0-3
+01:01:03.104 --> 01:01:10.147
+pues esto sería todo sobre los datos
+exportados. No sé si hay alguna duda,
+
+1312053c-e6d5-41df-8702-14f6837ec2a0-4
+01:01:10.147 --> 01:01:12.120
+hasta aquí todo bien.
+
+362ab8fd-b9df-4286-85b5-5e77a150449e-0
+01:01:15.200 --> 01:01:19.382
+¿Muy bien, vale?
+Pues vamos a pasar ya a la última parte
+
+362ab8fd-b9df-4286-85b5-5e77a150449e-1
+01:01:19.382 --> 01:01:23.491
+de la formación,
+que es el mantenimiento y limpieza del
+
+362ab8fd-b9df-4286-85b5-5e77a150449e-2
+01:01:23.491 --> 01:01:27.233
+del equipo.
+Voy a dejar de compartir para veros un
+
+362ab8fd-b9df-4286-85b5-5e77a150449e-3
+01:01:27.233 --> 01:01:31.856
+poquito más en grande, entonces pues nada,
+el equipo se puede.
+
+362ab8fd-b9df-4286-85b5-5e77a150449e-4
+01:01:31.856 --> 01:01:35.891
+Se puede limpiar y desinfectar con estas
+toallitas kl,
+
+362ab8fd-b9df-4286-85b5-5e77a150449e-5
+01:01:35.891 --> 01:01:38.680
+que son las que recomendamos nosotros.
+
+1a5673d6-c77b-47a1-8729-7dcc723c2f54-0
+01:01:40.400 --> 01:01:46.259
+En son fungicidas bactericidas que no
+tienen alcohol para para preservar un
+
+1a5673d6-c77b-47a1-8729-7dcc723c2f54-1
+01:01:46.259 --> 01:01:50.113
+poco el mantenimiento de Del equipo.
+Y pues nada,
+
+1a5673d6-c77b-47a1-8729-7dcc723c2f54-2
+01:01:50.113 --> 01:01:55.818
+simplemente lo que lo que recomendamos es
+coger una toallita y pues nada,
+
+1a5673d6-c77b-47a1-8729-7dcc723c2f54-3
+01:01:55.818 --> 01:02:01.600
+recomendamos limpiar las superficies del
+este sensor a veces, por ejemplo,
+
+1a5673d6-c77b-47a1-8729-7dcc723c2f54-4
+01:02:01.600 --> 01:02:06.920
+que que si veis que no no tenéis buena
+señal, pues podría ser bueno.
+
+1621fb36-091c-4256-a7dc-2af1b303939a-0
+01:02:07.480 --> 01:02:11.483
+Y limpiarlo un poquito ligeramente por si
+hubiese,
+
+1621fb36-091c-4256-a7dc-2af1b303939a-1
+01:02:11.483 --> 01:02:17.449
+pues no se pieles muertas o o restos de
+de participantes, lo que sea sudor,
+
+1621fb36-091c-4256-a7dc-2af1b303939a-2
+01:02:17.449 --> 01:02:23.415
+lo que lo que sea y lo que recomendamos
+es sobre todo en la parte donde hay
+
+1621fb36-091c-4256-a7dc-2af1b303939a-3
+01:02:23.415 --> 01:02:24.200
+ranuritas.
+
+61637c8c-8a21-4a0f-89cd-0f322b0e5364-0
+01:02:24.600 --> 01:02:30.903
+Pues intentar hacer la limpieza boca
+abajo para que toda la posible humedad
+
+61637c8c-8a21-4a0f-89cd-0f322b0e5364-1
+01:02:30.903 --> 01:02:35.382
+que que tenga la toallita porque está un
+poco húmeda.
+
+61637c8c-8a21-4a0f-89cd-0f322b0e5364-2
+01:02:35.382 --> 01:02:40.027
+Pues que no entre dentro de de la ranura
+y eso es todo.
+
+61637c8c-8a21-4a0f-89cd-0f322b0e5364-3
+01:02:40.027 --> 01:02:45.501
+Simplemente se puede desinfectar de esta
+forma YY eso sería todo.
+
+61637c8c-8a21-4a0f-89cd-0f322b0e5364-4
+01:02:45.501 --> 01:02:52.053
+Creo que por mi parte esto lo que tenía
+que explicar. ¿Tenéis alguna pregunta?
+
+61637c8c-8a21-4a0f-89cd-0f322b0e5364-5
+01:02:52.053 --> 01:02:52.799
+¿Queréis?
+
+86addd17-1a8c-44f2-9288-e85f4852158d-0
+01:02:53.560 --> 01:02:59.144
+¿Hacer algún comentario más?
+No sé si estas cosas las las lleváis
+
+86addd17-1a8c-44f2-9288-e85f4852158d-1
+01:02:59.144 --> 01:03:03.798
+vosotras o o eso es para hablar con otra
+gente. O sea,
+
+86addd17-1a8c-44f2-9288-e85f4852158d-2
+01:03:03.798 --> 01:03:08.452
+aquí estamos usando el el software este
+de sense Lite.
+
+86addd17-1a8c-44f2-9288-e85f4852158d-3
+01:03:08.452 --> 01:03:14.967
+Creo que había como un software más
+profesional o más avanzado que se vendía
+
+86addd17-1a8c-44f2-9288-e85f4852158d-4
+01:03:14.967 --> 01:03:15.560
+aparte.
+
+4a831435-7c31-4745-9c78-bda9a52be337-0
+01:03:19.040 --> 01:03:23.801
+Saber un poco para saber qué tipo de
+funcionalidades tiene o qué tipo de
+
+4a831435-7c31-4745-9c78-bda9a52be337-1
+01:03:23.801 --> 01:03:27.648
+métricas te da que no tienes aquí o no sé,
+ahora mismo no,
+
+4a831435-7c31-4745-9c78-bda9a52be337-2
+01:03:27.648 --> 01:03:33.127
+no teníamos el presupuesto para comprarlo,
+pero por eso a ver si luego más adelante
+
+4a831435-7c31-4745-9c78-bda9a52be337-3
+01:03:33.127 --> 01:03:37.497
+nos interesa. Sí, bueno,
+sense lite es el software que se usa para
+
+4a831435-7c31-4745-9c78-bda9a52be337-4
+01:03:37.497 --> 01:03:42.453
+grabar datos en crudo y el que está
+disponible de forma gratuita en nuestro
+
+4a831435-7c31-4745-9c78-bda9a52be337-5
+01:03:42.453 --> 01:03:45.649
+Download Center.
+Pero sí que es cierto que tuvo.
+
+4a831435-7c31-4745-9c78-bda9a52be337-6
+01:03:45.649 --> 01:03:47.280
+Es un profesional ese sí.
+
+7a076a7d-8ba5-412d-9fae-b709be47134e-0
+01:03:47.840 --> 01:03:52.074
+Es depende un poco de lo que necesitéis,
+o sea que que es lo que que es lo que
+
+7a076a7d-8ba5-412d-9fae-b709be47134e-1
+01:03:52.074 --> 01:03:55.076
+necesitaríais,
+porque a veces el más sencillo es el que
+
+7a076a7d-8ba5-412d-9fae-b709be47134e-2
+01:03:55.076 --> 01:03:57.434
+mejor viene,
+que es por ejemplo sense lite.
+
+7a076a7d-8ba5-412d-9fae-b709be47134e-3
+01:03:57.434 --> 01:04:01.025
+Pero si por ejemplo necesitáis métricas
+emocionales decodificadas,
+
+7a076a7d-8ba5-412d-9fae-b709be47134e-4
+01:04:01.025 --> 01:04:04.831
+pues quizás necesitáis una licencia.
+Pero claro, esto depende un poco.
+
+7a076a7d-8ba5-412d-9fae-b709be47134e-5
+01:04:04.831 --> 01:04:07.404
+¿De qué tipo de datos queréis conseguir?
+Claro,
+
+7a076a7d-8ba5-412d-9fae-b709be47134e-6
+01:04:07.404 --> 01:04:09.870
+yo yo te iba a plantear la pregunta al
+revés,
+
+7a076a7d-8ba5-412d-9fae-b709be47134e-7
+01:04:09.870 --> 01:04:14.158
+que es dependiendo de las funcionalidades
+o las métricas que me dé el software,
+
+7a076a7d-8ba5-412d-9fae-b709be47134e-8
+01:04:14.158 --> 01:04:14.480
+mejor.
+
+ed2c9518-b9dc-412d-aa56-72027eb5a247-0
+01:04:15.200 --> 01:04:19.387
+Puedo mirar a ver si algunas de esas me.
+O sea, pues yo qué sé,
+
+ed2c9518-b9dc-412d-aa56-72027eb5a247-1
+01:04:19.387 --> 01:04:24.361
+son métricas que se aceptan en mi,
+en mi comunidad científica y entonces me
+
+ed2c9518-b9dc-412d-aa56-72027eb5a247-2
+01:04:24.361 --> 01:04:27.960
+compensa mejor que calcularlas yo a mano
+o lo que sea.
+
+c4407ae8-f3c4-4bf1-96c3-71c51156970b-0
+01:04:29.160 --> 01:04:33.259
+Las métricas se obtienen a partir de 3
+equipos diferentes,
+
+c4407ae8-f3c4-4bf1-96c3-71c51156970b-1
+01:04:33.259 --> 01:04:36.733
+se pueden obtener entonces 1 de ellos es
+el ring.
+
+c4407ae8-f3c4-4bf1-96c3-71c51156970b-2
+01:04:36.733 --> 01:04:41.318
+A partir de aquí vais a obtener vais a
+obtener una métrica o dos.
+
+c4407ae8-f3c4-4bf1-96c3-71c51156970b-3
+01:04:41.318 --> 01:04:44.792
+Si me das un segundito te puedo decir
+cuáles son,
+
+c4407ae8-f3c4-4bf1-96c3-71c51156970b-4
+01:04:44.792 --> 01:04:50.350
+pero si queréis obtener más métricas,
+necesitaríais un eje que se llama Diadeni
+
+c4407ae8-f3c4-4bf1-96c3-71c51156970b-5
+01:04:50.350 --> 01:04:55.283
+YY luego un Eye tracker vale,
+ya sea estacionario o o o no vale o o de
+
+c4407ae8-f3c4-4bf1-96c3-71c51156970b-6
+01:04:55.283 --> 01:04:58.479
+gafas.
+Entonces el tema es que esta solución.
+
+93ebc4f3-7b32-46c7-9272-5e072f41f684-0
+01:04:58.800 --> 01:05:03.122
+Pues es una solución cerrada,
+porque al final son unas métricas que
+
+93ebc4f3-7b32-46c7-9272-5e072f41f684-1
+01:05:03.122 --> 01:05:07.953
+están ad hoc hechas con estos equipos.
+En concreto entonces en nuestro Help
+
+93ebc4f3-7b32-46c7-9272-5e072f41f684-2
+01:05:07.953 --> 01:05:11.068
+Center,
+que también es un recurso muy útil y que
+
+93ebc4f3-7b32-46c7-9272-5e072f41f684-3
+01:05:11.068 --> 01:05:15.009
+luego os mandaremos el enlace para que
+podáis explorar y tal.
+
+93ebc4f3-7b32-46c7-9272-5e072f41f684-4
+01:05:15.009 --> 01:05:20.094
+Aquí tenemos un post en el que decimos
+las las métricas que se obtienen. ¿Vale,
+
+93ebc4f3-7b32-46c7-9272-5e072f41f684-5
+01:05:20.094 --> 01:05:23.400
+entonces esto es un los vendemos como
+laboratorios?
+
+eb96ef3c-050c-43c8-a57a-08f9918aa1c1-0
+01:05:24.400 --> 01:05:28.674
+Entonces suelen ser un Pack de pues la
+diadema que te digo el eje con el anillo
+
+eb96ef3c-050c-43c8-a57a-08f9918aa1c1-1
+01:05:28.674 --> 01:05:31.400
+y con esto ya tendrías métricas.
+Y adicionalmente,
+
+eb96ef3c-050c-43c8-a57a-08f9918aa1c1-2
+01:05:31.400 --> 01:05:35.247
+si quieres también puedes tener métricas
+de tracking. Si es de interés,
+
+eb96ef3c-050c-43c8-a57a-08f9918aa1c1-3
+01:05:35.247 --> 01:05:38.240
+entonces con con ese Pack también también
+lo tendríais.
+
+2e4d40b0-44b2-40b4-888f-74c73e2acc7b-0
+01:05:39.320 --> 01:05:42.236
+Entonces, por ejemplo,
+la activación que tenéis aquí,
+
+2e4d40b0-44b2-40b4-888f-74c73e2acc7b-1
+01:05:42.236 --> 01:05:45.854
+toda la definición que luego os lo
+pasaremos por si es de interés,
+
+2e4d40b0-44b2-40b4-888f-74c73e2acc7b-2
+01:05:45.854 --> 01:05:50.066
+se obtiene con el ring y el impacto.
+Lo que os decía dos métricas son las que
+
+2e4d40b0-44b2-40b4-888f-74c73e2acc7b-3
+01:05:50.066 --> 01:05:53.576
+se pueden se pueden obtener. Vale,
+toda la definición la tenéis,
+
+2e4d40b0-44b2-40b4-888f-74c73e2acc7b-4
+01:05:53.576 --> 01:05:58.004
+como os digo en un enlace que os vamos a
+pasar del Head Center para que lo podáis
+
+2e4d40b0-44b2-40b4-888f-74c73e2acc7b-5
+01:05:58.004 --> 01:06:02.108
+explorar. Y luego Por otro lado,
+otra posibilidad es que utilicéis senslab,
+
+2e4d40b0-44b2-40b4-888f-74c73e2acc7b-6
+01:06:02.108 --> 01:06:04.160
+que es un software que tiene licencia.
+
+c754f579-9555-4e96-b3a9-a996b9788415-0
+01:06:04.960 --> 01:06:07.960
+De por vida, vale,
+o sea tú la compras si la tienes de de
+
+c754f579-9555-4e96-b3a9-a996b9788415-1
+01:06:07.960 --> 01:06:10.599
+por vida.
+Y la principal diferencia con respecto a
+
+c754f579-9555-4e96-b3a9-a996b9788415-2
+01:06:10.599 --> 01:06:14.790
+sense lite es básicamente que tienes una
+sincronización fácil con los equipos de
+
+c754f579-9555-4e96-b3a9-a996b9788415-3
+01:06:14.790 --> 01:06:17.636
+tracking que también comercializamos,
+que son de Toby,
+
+c754f579-9555-4e96-b3a9-a996b9788415-4
+01:06:17.636 --> 01:06:20.120
+que es una empresa con la que son los
+partners.
+
+6be2f2d3-0258-45c1-a08a-8a9b2769e6c4-0
+01:06:21.520 --> 01:06:25.508
+Entonces, esa es la principal diferencia,
+que lo puedes sincronizar de una manera
+
+6be2f2d3-0258-45c1-a08a-8a9b2769e6c4-1
+01:06:25.508 --> 01:06:28.427
+sencilla. En el caso de utilizar Setslite,
+lo puedes hacer,
+
+6be2f2d3-0258-45c1-a08a-8a9b2769e6c4-2
+01:06:28.427 --> 01:06:32.464
+pero tendrías que programarte tu código
+para que el equipo sea compatible por LSL,
+
+6be2f2d3-0258-45c1-a08a-8a9b2769e6c4-3
+01:06:32.464 --> 01:06:36.306
+etcétera. Entonces te lleva más trabajo,
+no es como que te da esa facilidad de
+
+6be2f2d3-0258-45c1-a08a-8a9b2769e6c4-4
+01:06:36.306 --> 01:06:39.760
+sincronización con otros equipos.
+Luego también tienes otro tipo de de
+
+6be2f2d3-0258-45c1-a08a-8a9b2769e6c4-5
+01:06:39.760 --> 01:06:43.603
+plantillas, pero que son más. ¿O sea,
+tienes plantillas definidas de estudios?
+
+6be2f2d3-0258-45c1-a08a-8a9b2769e6c4-6
+01:06:43.603 --> 01:06:46.424
+Pues para meter una imagen dentro del
+software, etcétera.
+
+6be2f2d3-0258-45c1-a08a-8a9b2769e6c4-7
+01:06:46.424 --> 01:06:49.440
+Pero esto ya es como más para estudios de
+neuromarketing más.
+
+438dbdad-9112-448e-a347-b18a99bea298-0
+01:06:49.840 --> 01:06:54.978
+Pensados la orientación de estudios del
+consumidor, investigación de consumidor,
+
+438dbdad-9112-448e-a347-b18a99bea298-1
+01:06:54.978 --> 01:06:59.419
+comportamiento de consumidor.
+Entonces no sé si me he explicado bien,
+
+438dbdad-9112-448e-a347-b18a99bea298-2
+01:06:59.419 --> 01:07:03.733
+claro, sí, sí, no lo entiendo. O sea,
+muchas de estas cosas, claro,
+
+438dbdad-9112-448e-a347-b18a99bea298-3
+01:07:03.733 --> 01:07:08.809
+a nosotros no nos quiero decir lo lo de
+tener el Eye Tracker y el DGY demás no,
+
+438dbdad-9112-448e-a347-b18a99bea298-4
+01:07:08.809 --> 01:07:12.996
+ya lo habíamos descartado porque en en
+nuestro entorno no. O sea,
+
+438dbdad-9112-448e-a347-b18a99bea298-5
+01:07:12.996 --> 01:07:17.119
+no es el tipo de estudio ni la señal de G
+nos va a ser muy útil.
+
+3a2a5523-67dd-4b5e-b254-655c1225828e-0
+01:07:18.360 --> 01:07:21.907
+Pero bueno,
+si me si nos pasáis la la información
+
+3a2a5523-67dd-4b5e-b254-655c1225828e-1
+01:07:21.907 --> 01:07:26.377
+sobre esas métricas,
+o sea lo que se puede calcular con el con
+
+3a2a5523-67dd-4b5e-b254-655c1225828e-2
+01:07:26.377 --> 01:07:30.209
+el teniendo esto solo YY si o sea, no,
+no solo tanto,
+
+3a2a5523-67dd-4b5e-b254-655c1225828e-3
+01:07:30.209 --> 01:07:35.885
+o sea una descripción de de las métricas.
+No sé si tenéis alguna referencia más
+
+3a2a5523-67dd-4b5e-b254-655c1225828e-4
+01:07:35.885 --> 01:07:38.440
+académica donde se diga, vale, pues.
+
+bbc4ccff-6213-421d-b734-ebd79b66d3e4-0
+01:07:39.400 --> 01:07:43.366
+¿El estudio donde se define esta métrica
+o tal más que para luego citar en los
+
+bbc4ccff-6213-421d-b734-ebd79b66d3e4-1
+01:07:43.366 --> 01:07:46.730
+películos, porque si no,
+luego en las secciones de métodos a veces
+
+bbc4ccff-6213-421d-b734-ebd79b66d3e4-2
+01:07:46.730 --> 01:07:49.240
+te dicen, sí, vale,
+esto es una cosa propietaria,
+
+bbc4ccff-6213-421d-b734-ebd79b66d3e4-3
+01:07:49.240 --> 01:07:52.554
+como sé que está midiendo lo que tú dices,
+está midiendo, no? Sí,
+
+bbc4ccff-6213-421d-b734-ebd79b66d3e4-4
+01:07:52.554 --> 01:07:55.617
+para esto quizás puedo pasar.
+También tenemos una en la web,
+
+bbc4ccff-6213-421d-b734-ebd79b66d3e4-5
+01:07:55.617 --> 01:07:58.679
+tenemos una sección específica de
+publicaciones científicas.
+
+32bef7d5-ec8c-471b-8b69-1ccb6408b83d-0
+01:07:59.200 --> 01:08:03.098
+Y se puede filtrar por por equipo.
+Entonces, si buscáis el el ring,
+
+32bef7d5-ec8c-471b-8b69-1ccb6408b83d-1
+01:08:03.098 --> 01:08:06.365
+podéis ver también,
+pues explorar un poquito qué tipo de
+
+32bef7d5-ec8c-471b-8b69-1ccb6408b83d-2
+01:08:06.365 --> 01:08:10.263
+publicaciones se han hecho,
+qué es lo que ha publicado la comunidad
+
+32bef7d5-ec8c-471b-8b69-1ccb6408b83d-3
+01:08:10.263 --> 01:08:13.703
+científica, etcétera.
+No sé si eso te podría servir. Bueno,
+
+32bef7d5-ec8c-471b-8b69-1ccb6408b83d-4
+01:08:13.703 --> 01:08:17.887
+si ahí se describe bien yo qué sé,
+pues las cosas que se calculan con el
+
+32bef7d5-ec8c-471b-8b69-1ccb6408b83d-5
+01:08:17.887 --> 01:08:22.359
+ring en términos un poco más. O sea,
+lo que queréis saber es qué podéis hacer
+
+32bef7d5-ec8c-471b-8b69-1ccb6408b83d-6
+01:08:22.359 --> 01:08:25.798
+con esto, qué qué,
+qué es lo que podéis obtener por vuestra
+
+32bef7d5-ec8c-471b-8b69-1ccb6408b83d-7
+01:08:25.798 --> 01:08:26.200
+cuenta.
+
+c77542ae-974c-4e4c-8ec9-61449b293c4a-0
+01:08:29.120 --> 01:08:35.019
+Bueno, o sea, no más bien, o sea,
+lo que yo quiero es reportar en mis
+
+c77542ae-974c-4e4c-8ec9-61449b293c4a-1
+01:08:35.019 --> 01:08:40.750
+papers, por decirlo así. Vale,
+si yo digo que he usado el ring y he
+
+c77542ae-974c-4e4c-8ec9-61449b293c4a-2
+01:08:40.750 --> 01:08:47.407
+usado el software senselab o lo que sea
+para calcular el impacto o la la otra,
+
+c77542ae-974c-4e4c-8ec9-61449b293c4a-3
+01:08:47.407 --> 01:08:53.559
+que has dicho que no me acuerdo poder
+aportar una referencia y que diga.
+
+3bd597b6-6af0-49e1-a8ec-8e0682f45a12-0
+01:08:54.440 --> 01:08:57.091
+O sea que el revisor,
+que es lo que suele pasar,
+
+3bd597b6-6af0-49e1-a8ec-8e0682f45a12-1
+01:08:57.091 --> 01:09:00.391
+el revisor te dice, vale,
+yo como sé que esto o sea que este
+
+3bd597b6-6af0-49e1-a8ec-8e0682f45a12-2
+01:09:00.391 --> 01:09:04.395
+dispositivo y que esta manera de
+calcularlo es buena o es una cosa que os
+
+3bd597b6-6af0-49e1-a8ec-8e0682f45a12-3
+01:09:04.395 --> 01:09:06.992
+inventáis o qué,
+entonces esa es un poco la sí,
+
+3bd597b6-6af0-49e1-a8ec-8e0682f45a12-4
+01:09:06.992 --> 01:09:11.428
+creo que también tenemos un no sé si la
+experta en este tipo de solución te lo he
+
+3bd597b6-6af0-49e1-a8ec-8e0682f45a12-5
+01:09:11.428 --> 01:09:15.216
+explicado como buenamente he sabido,
+pero creo que tenemos también un
+
+3bd597b6-6af0-49e1-a8ec-8e0682f45a12-6
+01:09:15.216 --> 01:09:18.137
+documento que explica de dónde vienen
+estas métricas.
+
+3bd597b6-6af0-49e1-a8ec-8e0682f45a12-7
+01:09:18.137 --> 01:09:22.412
+Entonces también lo las métricas que
+tenemos predefinidas. Vale, las quedamos,
+
+3bd597b6-6af0-49e1-a8ec-8e0682f45a12-8
+01:09:22.412 --> 01:09:24.360
+entonces también lo voy a consultar.
+
+d2afc2c7-4301-4c49-94dc-8f095a0141c7-0
+01:09:24.440 --> 01:09:29.927
+¿Con mi compañero, que de soporte,
+que es el experto en este tema que creo
+
+d2afc2c7-4301-4c49-94dc-8f095a0141c7-1
+01:09:29.927 --> 01:09:35.488
+que está De hecho también subido en el
+Health Center, me atrevería a decir,
+
+d2afc2c7-4301-4c49-94dc-8f095a0141c7-2
+01:09:35.488 --> 01:09:40.024
+pero lo consultamos? Sí,
+lo lo que tengáis en ese sentido nos
+
+d2afc2c7-4301-4c49-94dc-8f095a0141c7-3
+01:09:40.024 --> 01:09:46.023
+vendría guay para ver siempre parece una
+cosa típica cuando reportas papers y que
+
+d2afc2c7-4301-4c49-94dc-8f095a0141c7-4
+01:09:46.023 --> 01:09:51.365
+a veces te te atacan por ese lado.
+No vale, pues lo apuntamos para para,
+
+d2afc2c7-4301-4c49-94dc-8f095a0141c7-5
+01:09:51.365 --> 01:09:53.560
+pues muy bien, muy bien, pues.
+
+13182359-5cc6-4f95-8aae-38680574f141-0
+01:09:55.440 --> 01:09:59.728
+Muchas gracias por por el tiempo.
+Esta mañana esperamos que que os haya
+
+13182359-5cc6-4f95-8aae-38680574f141-1
+01:09:59.728 --> 01:10:04.434
+gustado y ahora más os enviaremos todos
+los recursos de los que hemos hablado.
+
+13182359-5cc6-4f95-8aae-38680574f141-2
+01:10:04.434 --> 01:10:09.437
+Muy bien, vale cualquier duda que tengáis,
+nos escribís a su porta arroba punto com
+
+13182359-5cc6-4f95-8aae-38680574f141-3
+01:10:09.437 --> 01:10:13.368
+y lo vemos, vale, vale,
+y la la grabación esta entonces si nos la
+
+13182359-5cc6-4f95-8aae-38680574f141-4
+01:10:13.368 --> 01:10:17.478
+compartís también en el correo,
+ahora mismo en el correo os enviamos
+
+13182359-5cc6-4f95-8aae-38680574f141-5
+01:10:17.478 --> 01:10:22.005
+todos los recursos y la grabación.
+Muchas gracias, muy bien, buen día Chao,
+
+13182359-5cc6-4f95-8aae-38680574f141-6
+01:10:22.005 --> 01:10:22.720
+hasta luego.
